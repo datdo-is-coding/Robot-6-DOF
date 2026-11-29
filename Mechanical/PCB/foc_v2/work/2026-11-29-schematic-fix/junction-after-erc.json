@@ -1,0 +1,100 @@
+{
+  "foc_v2.kicad_sch": {
+    "by_kind": {},
+    "check": "ERC",
+    "document": "foc_v2.kicad_sch",
+    "errors": 0,
+    "note": "This ERC covers the one sheet; nets that leave it through hierarchical or global labels are treated as driven elsewhere. The tests across sheets (symbol units, footprints and values of a multi-unit symbol, label names) look at every sheet of the hierarchy.",
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\".",
+    "violations": [],
+    "warnings": 0,
+    "warnings_by_kind": {}
+  },
+  "MCU.kicad_sch": {
+    "by_kind": {},
+    "check": "ERC",
+    "document": "MCU.kicad_sch",
+    "errors": 0,
+    "note": "This ERC covers the one sheet; nets that leave it through hierarchical or global labels are treated as driven elsewhere. The tests across sheets (symbol units, footprints and values of a multi-unit symbol, label names) look at every sheet of the hierarchy.",
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\".",
+    "violations": [],
+    "warnings": 0,
+    "warnings_by_kind": {}
+  },
+  "gatedrv.kicad_sch": {
+    "by_kind": {},
+    "check": "ERC",
+    "document": "gatedrv.kicad_sch",
+    "errors": 0,
+    "note": "This ERC covers the one sheet; nets that leave it through hierarchical or global labels are treated as driven elsewhere. The tests across sheets (symbol units, footprints and values of a multi-unit symbol, label names) look at every sheet of the hierarchy.",
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\".",
+    "violations": [
+      {
+        "code": "isolated_pin_label",
+        "message": "Label connected to only one pin",
+        "refs": [],
+        "severity": "warning",
+        "x": 133.35,
+        "y": 170.18
+      },
+      {
+        "code": "isolated_pin_label",
+        "message": "Label connected to only one pin",
+        "refs": [],
+        "severity": "warning",
+        "x": 144.78,
+        "y": 153.67
+      },
+      {
+        "code": "isolated_pin_label",
+        "message": "Label connected to only one pin",
+        "refs": [],
+        "severity": "warning",
+        "x": 173.99,
+        "y": 168.91
+      }
+    ],
+    "warnings": 3,
+    "warnings_by_kind": {
+      "isolated_pin_label": 3
+    }
+  },
+  "hall.kicad_sch": {
+    "by_kind": {},
+    "check": "ERC",
+    "document": "hall.kicad_sch",
+    "errors": 0,
+    "note": "This ERC covers the one sheet; nets that leave it through hierarchical or global labels are treated as driven elsewhere. The tests across sheets (symbol units, footprints and values of a multi-unit symbol, label names) look at every sheet of the hierarchy.",
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\".",
+    "violations": [
+      {
+        "code": "isolated_pin_label",
+        "message": "Label connected to only one pin",
+        "refs": [],
+        "severity": "warning",
+        "x": 111.76,
+        "y": 69.85
+      }
+    ],
+    "warnings": 1,
+    "warnings_by_kind": {
+      "isolated_pin_label": 1
+    }
+  },
+  "communication.kicad_sch": {
+    "by_kind": {},
+    "check": "ERC",
+    "document": "communication.kicad_sch",
+    "errors": 0,
+    "note": "This ERC covers the one sheet; nets that leave it through hierarchical or global labels are treated as driven elsewhere. The tests across sheets (symbol units, footprints and values of a multi-unit symbol, label names) look at every sheet of the hierarchy.",
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\".",
+    "violations": [],
+    "warnings": 0,
+    "warnings_by_kind": {}
+  }
+}

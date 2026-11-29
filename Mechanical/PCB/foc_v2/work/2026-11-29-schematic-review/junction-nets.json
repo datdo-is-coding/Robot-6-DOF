@@ -1,0 +1,1097 @@
+{
+  "MCU.kicad_sch": {
+    "count": 63,
+    "document": "MCU.kicad_sch",
+    "nets": [
+      {
+        "name": "+3V3",
+        "pins": [
+          "C1.1",
+          "C2.1",
+          "C3.1",
+          "C4.1",
+          "FB1.2",
+          "R1.1",
+          "R2.1",
+          "R4.1",
+          "R5.1",
+          "U1.19(VDD)",
+          "U1.32(VDD)",
+          "U1.48(VDD)",
+          "U1.64(VDD)"
+        ]
+      },
+      {
+        "name": "+3V3A",
+        "pins": [
+          "C5.1",
+          "C6.1",
+          "FB1.1",
+          "U1.13(VDDA)"
+        ]
+      },
+      {
+        "name": "BOOT0",
+        "pins": [
+          "R3.2",
+          "U1.60(BOOT0)"
+        ]
+      },
+      {
+        "name": "CAN1_RX",
+        "pins": [
+          "U1.61(PB8)"
+        ]
+      },
+      {
+        "name": "CAN1_TX",
+        "pins": [
+          "U1.62(PB9)"
+        ]
+      },
+      {
+        "name": "EN_GATE1",
+        "pins": [
+          "U1.40(PC9)"
+        ]
+      },
+      {
+        "name": "EN_GATE2",
+        "pins": [
+          "U1.33(PB12)"
+        ]
+      },
+      {
+        "name": "ENCD1_A",
+        "pins": [
+          "U1.50(PA15)"
+        ]
+      },
+      {
+        "name": "ENCD1_B",
+        "pins": [
+          "U1.55(PB3)"
+        ]
+      },
+      {
+        "name": "ENCD1_I",
+        "pins": [
+          "U1.29(PB10)"
+        ]
+      },
+      {
+        "name": "ENCD2_A",
+        "pins": [
+          "U1.14(PA0)"
+        ]
+      },
+      {
+        "name": "ENCD2_B",
+        "pins": [
+          "U1.15(PA1)"
+        ]
+      },
+      {
+        "name": "ENCD2_I",
+        "pins": [
+          "U1.16(PA2)"
+        ]
+      },
+      {
+        "name": "GND",
+        "pins": [
+          "C1.2",
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.1",
+          "C9.1",
+          "C10.2",
+          "C11.2",
+          "D1.1(K)",
+          "J1.3(Pin_3)",
+          "R3.1",
+          "U1.12(VSSA)",
+          "U1.18(VSS)",
+          "U1.63(VSS)",
+          "Y1.2(G)",
+          "Y1.4(G)"
+        ]
+      },
+      {
+        "name": "IO_PB2",
+        "pins": [
+          "U1.28(PB2)"
+        ]
+      },
+      {
+        "name": "IO_PC15",
+        "pins": [
+          "U1.4(PC15)"
+        ]
+      },
+      {
+        "name": "IO_PC4",
+        "pins": [
+          "U1.24(PC4)"
+        ]
+      },
+      {
+        "name": "IO_PC5",
+        "pins": [
+          "U1.25(PC5)"
+        ]
+      },
+      {
+        "name": "IO_PD2",
+        "pins": [
+          "U1.54(PD2)"
+        ]
+      },
+      {
+        "name": "ISENSE1_A",
+        "pins": [
+          "U1.11(PC3)"
+        ]
+      },
+      {
+        "name": "ISENSE1_B",
+        "pins": [
+          "U1.17(PA3)"
+        ]
+      },
+      {
+        "name": "ISENSE1_C",
+        "pins": [
+          "U1.20(PA4)"
+        ]
+      },
+      {
+        "name": "ISENSE2_A",
+        "pins": [
+          "U1.8(PC0)"
+        ]
+      },
+      {
+        "name": "ISENSE2_B",
+        "pins": [
+          "U1.9(PC1)"
+        ]
+      },
+      {
+        "name": "ISENSE2_C",
+        "pins": [
+          "U1.10(PC2)"
+        ]
+      },
+      {
+        "name": "LED_G",
+        "pins": [
+          "D3.1(K)",
+          "U1.3(PC14)"
+        ]
+      },
+      {
+        "name": "LED_R",
+        "pins": [
+          "D2.1(K)",
+          "U1.2(PC13)"
+        ]
+      },
+      {
+        "name": "NFAULT1",
+        "pins": [
+          "U1.30(PB11)"
+        ]
+      },
+      {
+        "name": "NFAULT2",
+        "pins": [
+          "U1.53(PC12)"
+        ]
+      },
+      {
+        "name": "NRST",
+        "pins": [
+          "C7.1",
+          "R1.2",
+          "U1.7(NRST)"
+        ]
+      },
+      {
+        "name": "OSC_IN",
+        "pins": [
+          "C8.2",
+          "U1.5(PH0)",
+          "Y1.1(1)"
+        ]
+      },
+      {
+        "name": "OSC_OUT",
+        "pins": [
+          "C9.2",
+          "U1.6(PH1)",
+          "Y1.3(3)"
+        ]
+      },
+      {
+        "name": "PV_SENSE",
+        "pins": [
+          "U1.22(PA6)"
+        ]
+      },
+      {
+        "name": "PWM1_A",
+        "pins": [
+          "U1.41(PA8)"
+        ]
+      },
+      {
+        "name": "PWM1_AN",
+        "pins": [
+          "U1.34(PB13)"
+        ]
+      },
+      {
+        "name": "PWM1_B",
+        "pins": [
+          "U1.42(PA9)"
+        ]
+      },
+      {
+        "name": "PWM1_BN",
+        "pins": [
+          "U1.35(PB14)"
+        ]
+      },
+      {
+        "name": "PWM1_C",
+        "pins": [
+          "U1.43(PA10)"
+        ]
+      },
+      {
+        "name": "PWM1_CN",
+        "pins": [
+          "U1.36(PB15)"
+        ]
+      },
+      {
+        "name": "PWM2_A",
+        "pins": [
+          "U1.37(PC6)"
+        ]
+      },
+      {
+        "name": "PWM2_AN",
+        "pins": [
+          "U1.23(PA7)"
+        ]
+      },
+      {
+        "name": "PWM2_B",
+        "pins": [
+          "U1.38(PC7)"
+        ]
+      },
+      {
+        "name": "PWM2_BN",
+        "pins": [
+          "U1.26(PB0)"
+        ]
+      },
+      {
+        "name": "PWM2_C",
+        "pins": [
+          "U1.39(PC8)"
+        ]
+      },
+      {
+        "name": "PWM2_CN",
+        "pins": [
+          "U1.27(PB1)"
+        ]
+      },
+      {
+        "name": "SPI1_MISO",
+        "pins": [
+          "U1.56(PB4)"
+        ]
+      },
+      {
+        "name": "SPI1_MOSI",
+        "pins": [
+          "U1.57(PB5)"
+        ]
+      },
+      {
+        "name": "SPI1_SCK",
+        "pins": [
+          "U1.21(PA5)"
+        ]
+      },
+      {
+        "name": "SPI1_SS0",
+        "pins": [
+          "U1.51(PC10)"
+        ]
+      },
+      {
+        "name": "SPI1_SS1",
+        "pins": [
+          "U1.52(PC11)"
+        ]
+      },
+      {
+        "name": "SWCLK",
+        "pins": [
+          "J1.2(Pin_2)",
+          "U1.49(PA14)"
+        ]
+      },
+      {
+        "name": "SWDIO",
+        "pins": [
+          "J1.1(Pin_1)",
+          "U1.46(PA13)"
+        ]
+      },
+      {
+        "name": "UART1_RX",
+        "pins": [
+          "U1.59(PB7)"
+        ]
+      },
+      {
+        "name": "UART1_TX",
+        "pins": [
+          "U1.58(PB6)"
+        ]
+      },
+      {
+        "name": "USB_N",
+        "pins": [
+          "U1.44(PA11)"
+        ]
+      },
+      {
+        "name": "USB_P",
+        "pins": [
+          "U1.45(PA12)"
+        ]
+      },
+      {
+        "name": "Net-(D1-A)",
+        "pins": [
+          "D1.2(A)",
+          "R2.2"
+        ]
+      },
+      {
+        "name": "Net-(D2-A)",
+        "pins": [
+          "D2.2(A)",
+          "R4.2"
+        ]
+      },
+      {
+        "name": "Net-(D3-A)",
+        "pins": [
+          "D3.2(A)",
+          "R5.2"
+        ]
+      },
+      {
+        "name": "Net-(J1-MountPin)",
+        "pins": [
+          "J1.MP(MountPin)"
+        ]
+      },
+      {
+        "name": "Net-(U1-VBAT)",
+        "pins": [
+          "U1.1(VBAT)"
+        ]
+      },
+      {
+        "name": "Net-(U1-VCAP_1)",
+        "pins": [
+          "C10.1",
+          "U1.31(VCAP_1)"
+        ]
+      },
+      {
+        "name": "Net-(U1-VCAP_2)",
+        "pins": [
+          "C11.1",
+          "U1.47(VCAP_2)"
+        ]
+      }
+    ],
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\"."
+  },
+  "gatedrv.kicad_sch": {
+    "count": 45,
+    "document": "gatedrv.kicad_sch",
+    "nets": [
+      {
+        "name": "+3V3",
+        "pins": [
+          "C21.2",
+          "IC1.26(VREF)",
+          "R8.2"
+        ]
+      },
+      {
+        "name": "+5V",
+        "pins": [
+          "C16.1",
+          "L1.1(1)",
+          "R6.1",
+          "TP1.1(1)"
+        ]
+      },
+      {
+        "name": "DVDD",
+        "pins": [
+          "C20.1",
+          "IC1.36(DVDD)"
+        ]
+      },
+      {
+        "name": "EN_GATE1",
+        "pins": [
+          "IC1.33(ENABLE)",
+          "R10.1"
+        ]
+      },
+      {
+        "name": "GHA",
+        "pins": [
+          "IC1.8(GHA)",
+          "R1.1"
+        ]
+      },
+      {
+        "name": "GHB",
+        "pins": [
+          "IC1.17(GHB)",
+          "R3.1"
+        ]
+      },
+      {
+        "name": "GHC",
+        "pins": [
+          "IC1.18(GHC)",
+          "R5.1"
+        ]
+      },
+      {
+        "name": "GLA",
+        "pins": [
+          "IC1.10(GLA)",
+          "R2.1"
+        ]
+      },
+      {
+        "name": "GLB",
+        "pins": [
+          "IC1.15(GLB)",
+          "R4.1"
+        ]
+      },
+      {
+        "name": "GLC",
+        "pins": [
+          "IC1.20(GLC)",
+          "R7.1"
+        ]
+      },
+      {
+        "also_labelled": [
+          "SNB",
+          "SNA",
+          "SNC"
+        ],
+        "name": "GND",
+        "pins": [
+          "C1.2",
+          "C2.2",
+          "C3.2",
+          "C12.2",
+          "C13.2",
+          "C16.2",
+          "C17.1",
+          "C20.2",
+          "C21.1",
+          "C_BULK1.2",
+          "C_BUS1.2",
+          "C_BUS2.2",
+          "C_BUS3.2",
+          "D4.2(A)",
+          "IC1.2(PGND)",
+          "IC1.12(SNA)",
+          "IC1.13(SNB)",
+          "IC1.22(SNC)",
+          "IC1.27(DGND)",
+          "IC1.34(CAL)",
+          "IC1.35(AGND)",
+          "IC1.43(BGND)",
+          "IC1.49(THERMAL_PAD)",
+          "R9.2",
+          "R10.2",
+          "R_SA.2",
+          "R_SB.2",
+          "R_SC.2"
+        ]
+      },
+      {
+        "name": "ISENSE1_A",
+        "pins": [
+          "IC1.25(SOA)"
+        ]
+      },
+      {
+        "name": "ISENSE1_B",
+        "pins": [
+          "IC1.24(SOB)"
+        ]
+      },
+      {
+        "name": "ISENSE1_C",
+        "pins": [
+          "IC1.23(SOC)"
+        ]
+      },
+      {
+        "name": "NFAULT1",
+        "pins": [
+          "IC1.28(NFAULT)",
+          "R8.1"
+        ]
+      },
+      {
+        "name": "PWM1_A",
+        "pins": [
+          "IC1.37(INHA)"
+        ]
+      },
+      {
+        "name": "PWM1_AN",
+        "pins": [
+          "IC1.38(INLA)"
+        ]
+      },
+      {
+        "name": "PWM1_B",
+        "pins": [
+          "IC1.39(INHB)"
+        ]
+      },
+      {
+        "name": "PWM1_BN",
+        "pins": [
+          "IC1.40(INLB)"
+        ]
+      },
+      {
+        "name": "PWM1_C",
+        "pins": [
+          "IC1.41(INHC)"
+        ]
+      },
+      {
+        "name": "PWM1_CN",
+        "pins": [
+          "IC1.42(INLC)"
+        ]
+      },
+      {
+        "name": "SHA",
+        "pins": [
+          "IC1.9(SHA)",
+          "J1.1(1)",
+          "Q1.1(S)",
+          "Q1.2(S)",
+          "Q1.3(S)",
+          "Q2.5(D)"
+        ]
+      },
+      {
+        "name": "SHB",
+        "pins": [
+          "IC1.16(SHB)",
+          "J2.1(1)",
+          "Q3.1(S)",
+          "Q3.2(S)",
+          "Q3.3(S)",
+          "Q4.5(D)"
+        ]
+      },
+      {
+        "name": "SHC",
+        "pins": [
+          "IC1.19(SHC)",
+          "J3.1(1)",
+          "Q5.1(S)",
+          "Q5.2(S)",
+          "Q5.3(S)",
+          "Q6.5(D)"
+        ]
+      },
+      {
+        "name": "SPA",
+        "pins": [
+          "C1.1",
+          "IC1.11(SPA)",
+          "Q2.1(S)",
+          "Q2.2(S)",
+          "Q2.3(S)",
+          "R_SA.1"
+        ]
+      },
+      {
+        "name": "SPB",
+        "pins": [
+          "C2.1",
+          "IC1.14(SPB)",
+          "Q4.1(S)",
+          "Q4.2(S)",
+          "Q4.3(S)",
+          "R_SB.1"
+        ]
+      },
+      {
+        "name": "SPC",
+        "pins": [
+          "C3.1",
+          "IC1.21(SPC)",
+          "Q6.1(S)",
+          "Q6.2(S)",
+          "Q6.3(S)",
+          "R_SC.1"
+        ]
+      },
+      {
+        "name": "SPI1_MISO",
+        "pins": [
+          "IC1.29(SDO)"
+        ]
+      },
+      {
+        "name": "SPI1_MOSI",
+        "pins": [
+          "IC1.30(SDI)"
+        ]
+      },
+      {
+        "name": "SPI1_SCK",
+        "pins": [
+          "IC1.31(SCLK)"
+        ]
+      },
+      {
+        "name": "SPI1_SS0",
+        "pins": [
+          "IC1.32(NSCS)"
+        ]
+      },
+      {
+        "name": "VS",
+        "pins": [
+          "C12.1",
+          "C13.1",
+          "C17.2",
+          "C18.2",
+          "C_BULK1.1",
+          "C_BUS1.1",
+          "C_BUS2.1",
+          "C_BUS3.1",
+          "IC1.6(VM)",
+          "IC1.7(VDRAIN)",
+          "IC1.47(VIN)",
+          "IC1.48(NSHDN)",
+          "Q1.5(D)",
+          "Q3.5(D)",
+          "Q5.5(D)"
+        ]
+      },
+      {
+        "name": "Net-(D4-K)",
+        "pins": [
+          "C15.1",
+          "D4.1(K)",
+          "IC1.45(SW)",
+          "L1.2(2)"
+        ]
+      },
+      {
+        "name": "Net-(IC1-CB)",
+        "pins": [
+          "C15.2",
+          "IC1.44(CB)"
+        ]
+      },
+      {
+        "name": "Net-(IC1-CPH)",
+        "pins": [
+          "C19.1",
+          "IC1.4(CPH)"
+        ]
+      },
+      {
+        "name": "Net-(IC1-CPL)",
+        "pins": [
+          "C19.2",
+          "IC1.3(CPL)"
+        ]
+      },
+      {
+        "name": "Net-(IC1-FB)",
+        "pins": [
+          "IC1.1(FB)",
+          "R6.2",
+          "R9.1"
+        ]
+      },
+      {
+        "name": "Net-(IC1-NC)",
+        "pins": [
+          "IC1.46(NC)"
+        ]
+      },
+      {
+        "name": "Net-(IC1-VCP)",
+        "pins": [
+          "C18.1",
+          "IC1.5(VCP)"
+        ]
+      },
+      {
+        "name": "Net-(Q1-G)",
+        "pins": [
+          "Q1.4(G)",
+          "R1.2"
+        ]
+      },
+      {
+        "name": "Net-(Q2-G)",
+        "pins": [
+          "Q2.4(G)",
+          "R2.2"
+        ]
+      },
+      {
+        "name": "Net-(Q3-G)",
+        "pins": [
+          "Q3.4(G)",
+          "R3.2"
+        ]
+      },
+      {
+        "name": "Net-(Q4-G)",
+        "pins": [
+          "Q4.4(G)",
+          "R4.2"
+        ]
+      },
+      {
+        "name": "Net-(Q5-G)",
+        "pins": [
+          "Q5.4(G)",
+          "R5.2"
+        ]
+      },
+      {
+        "name": "Net-(Q6-G)",
+        "pins": [
+          "Q6.4(G)",
+          "R7.2"
+        ]
+      }
+    ],
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\"."
+  },
+  "hall.kicad_sch": {
+    "count": 15,
+    "document": "hall.kicad_sch",
+    "nets": [
+      {
+        "name": "+3V3",
+        "pins": [
+          "C14.2",
+          "U2.13(VDD)"
+        ]
+      },
+      {
+        "name": "GND",
+        "pins": [
+          "C14.1",
+          "U2.8(GND)",
+          "U2.10(TEST)",
+          "U2.17(PAD)"
+        ]
+      },
+      {
+        "name": "HALL_CS",
+        "pins": [
+          "U2.5(~{CS})"
+        ]
+      },
+      {
+        "name": "HALL_MISO",
+        "pins": [
+          "U2.7(MISO)"
+        ]
+      },
+      {
+        "name": "HALL_MOSI",
+        "pins": [
+          "U2.4(MOSI)"
+        ]
+      },
+      {
+        "name": "HALL_SCLK",
+        "pins": [
+          "U2.12(SCLK)"
+        ]
+      },
+      {
+        "name": "HALL_SSCK",
+        "pins": [
+          "U2.15(SSCK)"
+        ]
+      },
+      {
+        "name": "HALL_SSD",
+        "pins": [
+          "U2.1(SSD)"
+        ]
+      },
+      {
+        "name": "Net-(U2-A)",
+        "pins": [
+          "U2.2(A)"
+        ]
+      },
+      {
+        "name": "Net-(U2-B)",
+        "pins": [
+          "U2.6(B)"
+        ]
+      },
+      {
+        "name": "Net-(U2-MGH)",
+        "pins": [
+          "TP2.1(1)",
+          "U2.16(MGH)"
+        ]
+      },
+      {
+        "name": "Net-(U2-MGL)",
+        "pins": [
+          "TP3.1(1)",
+          "U2.11(MGL)"
+        ]
+      },
+      {
+        "name": "Net-(U2-NC)",
+        "pins": [
+          "U2.14(NC)"
+        ]
+      },
+      {
+        "name": "Net-(U2-PWM)",
+        "pins": [
+          "U2.9(PWM)"
+        ]
+      },
+      {
+        "name": "Net-(U2-Z)",
+        "pins": [
+          "U2.3(Z)"
+        ]
+      }
+    ],
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\"."
+  },
+  "communication.kicad_sch": {
+    "count": 21,
+    "document": "communication.kicad_sch",
+    "nets": [
+      {
+        "name": "+3V3",
+        "pins": [
+          "C47.2",
+          "R26.1",
+          "U9.5(VIO)"
+        ]
+      },
+      {
+        "name": "+5V",
+        "pins": [
+          "C48.2",
+          "D5.1(K)",
+          "U9.3(VCC)"
+        ]
+      },
+      {
+        "name": "CAN_N",
+        "pins": [
+          "J8.2(Pin_2)",
+          "J9.2(Pin_2)",
+          "R30.2",
+          "R31.2",
+          "U9.6(CANL)"
+        ]
+      },
+      {
+        "name": "CAN_P",
+        "pins": [
+          "J8.1(Pin_1)",
+          "J9.1(Pin_1)",
+          "R29.2",
+          "R30.1",
+          "U9.7(CANH)"
+        ]
+      },
+      {
+        "name": "CAN_RX",
+        "pins": [
+          "U9.4(RXD)"
+        ]
+      },
+      {
+        "name": "CAN_TX",
+        "pins": [
+          "U9.1(TXD)"
+        ]
+      },
+      {
+        "name": "GND",
+        "pins": [
+          "C47.1",
+          "C48.1",
+          "C49.1",
+          "J7.A1(GND)",
+          "J7.A12(GND)",
+          "J7.B1(GND)",
+          "J7.B12(GND)",
+          "J7.S1(SHIELD)",
+          "J8.3(Pin_3)",
+          "J9.3(Pin_3)",
+          "U8.2(GND)",
+          "U9.2(GND)",
+          "U9.8(S)",
+          "U9.9(GND)"
+        ]
+      },
+      {
+        "name": "USB_N",
+        "pins": [
+          "R27.2"
+        ]
+      },
+      {
+        "name": "USB_P",
+        "pins": [
+          "R28.2"
+        ]
+      },
+      {
+        "name": "VBUS",
+        "pins": [
+          "D5.2(A)",
+          "J7.A4(VBUS)",
+          "J7.A9(VBUS)",
+          "J7.B4(VBUS)",
+          "J7.B9(VBUS)",
+          "U8.5(VBUS)"
+        ]
+      },
+      {
+        "name": "Net-(C49-Pad2)",
+        "pins": [
+          "C49.2",
+          "R29.1",
+          "R31.1"
+        ]
+      },
+      {
+        "name": "Net-(J7-CC1)",
+        "pins": [
+          "J7.A5(CC1)"
+        ]
+      },
+      {
+        "name": "Net-(J7-CC2)",
+        "pins": [
+          "J7.B5(CC2)"
+        ]
+      },
+      {
+        "name": "Net-(J7-D-)",
+        "pins": [
+          "J7.A7(D-)",
+          "J7.B7(D-)",
+          "U8.1(I/O1)"
+        ]
+      },
+      {
+        "name": "Net-(J7-D+)",
+        "pins": [
+          "J7.A6(D+)",
+          "J7.B6(D+)",
+          "U8.3(I/O2)"
+        ]
+      },
+      {
+        "name": "Net-(J7-SBU1)",
+        "pins": [
+          "J7.A8(SBU1)"
+        ]
+      },
+      {
+        "name": "Net-(J7-SBU2)",
+        "pins": [
+          "J7.B8(SBU2)"
+        ]
+      },
+      {
+        "name": "Net-(J8-MountPin)",
+        "pins": [
+          "J8.MP(MountPin)"
+        ]
+      },
+      {
+        "name": "Net-(J9-MountPin)",
+        "pins": [
+          "J9.MP(MountPin)"
+        ]
+      },
+      {
+        "name": "Net-(U8-I/O1)",
+        "pins": [
+          "R27.1",
+          "U8.6(I/O1)"
+        ]
+      },
+      {
+        "name": "Net-(U8-I/O2)",
+        "pins": [
+          "R26.2",
+          "R28.1",
+          "U8.4(I/O2)"
+        ]
+      }
+    ],
+    "pcb": "foc_v2",
+    "pcbs": "This project has 14 PCBs: \"foc_v2\", \"scratch\", \"before\", \"candidate\", \"2026-11-13-pcb-layout\", \"before\", \"before-publish-live\", \"candidate\", \"publish-backup\", \"before\", \"candidate\", \"saved-before\", \"encoder-spi2-pads\", \"layout-67p5\". This call worked on \"foc_v2\". Documents are named inside their PCB; to work on another, pass document as \"<PCB name>/board\", \"<PCB name>/schematic\" or \"<PCB name>/<sheet>.kicad_sch\"."
+  }
+}

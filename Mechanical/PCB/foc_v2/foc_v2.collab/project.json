@@ -1,0 +1,776 @@
+{
+  "docs": [
+    {
+      "docId": "3c6a5531-35ce-4da5-8116-59dacd2467e6",
+      "docType": "kicad_sch",
+      "path": "communication.kicad_sch"
+    },
+    {
+      "docId": "99a589a3-985d-45e1-ae19-f000aa0168da",
+      "docType": "design_rules",
+      "path": "foc_v2.kicad_dru"
+    },
+    {
+      "docId": "68f745a4-fde3-4d99-bca6-872276496f36",
+      "docType": "kicad_pcb",
+      "path": "foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "e11e811e-2abe-4b0d-9fc2-3d6654050744",
+      "docType": "kicad_pro",
+      "path": "foc_v2.kicad_pro"
+    },
+    {
+      "docId": "0e754eda-a5e6-4048-84c1-6fb75110b3e8",
+      "docType": "kicad_sch",
+      "path": "foc_v2.kicad_sch"
+    },
+    {
+      "docId": "86428387-7fe6-4bc8-9519-5e7814b27489",
+      "docType": "symbol_lib",
+      "path": "foc_v2.kicad_sym"
+    },
+    {
+      "docId": "e689784c-adbc-4b40-8bf3-b9db9eb50c44",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/AMASS_XT30PW-M_Edge_NoSilk.kicad_mod"
+    },
+    {
+      "docId": "66c9e79e-32bc-4273-854e-5e308605db0d",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/C_TDK_CGA6_SoftTerm_1210.kicad_mod"
+    },
+    {
+      "docId": "efe9a6a4-0a5b-4fe6-bcd5-c6c28594a32d",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/C_TDK_CKG57N_6.0x5.0mm.kicad_mod"
+    },
+    {
+      "docId": "0b5cdfb1-0dc8-43b2-b705-a0fe196e17b9",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/Encoder_SPI_SolderPads_1x06_P2.20mm.kicad_mod"
+    },
+    {
+      "docId": "f03b142d-adca-4699-b006-5746afb673b8",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/MA730_QFN16_3x3.kicad_mod"
+    },
+    {
+      "docId": "68ede7bc-aefe-471a-b519-1f4d49e8120c",
+      "docType": "footprint",
+      "path": "foc_v2.pretty/NetTie_Kelvin.kicad_mod"
+    },
+    {
+      "docId": "3cf0b486-846c-4d0d-b6e6-c5397c606628",
+      "docType": "lib_table",
+      "path": "fp-lib-table"
+    },
+    {
+      "docId": "ffba5985-5203-4e5b-9192-736d06efb27d",
+      "docType": "kicad_sch",
+      "path": "gatedrv.kicad_sch"
+    },
+    {
+      "docId": "76983438-4fea-4672-9b85-84d92437d851",
+      "docType": "kicad_sch",
+      "path": "hall.kicad_sch"
+    },
+    {
+      "docId": "65dee7b0-6e72-448d-bad7-bf4b1992e76c",
+      "docType": "kicad_sch",
+      "path": "MCU.kicad_sch"
+    },
+    {
+      "docId": "99979d23-f77b-48c1-bfd4-97ced5d1e426",
+      "docType": "kicad_pcb",
+      "path": "scratch/clean_step3.kicad_pcb"
+    },
+    {
+      "docId": "2943c404-ee5d-4fdc-ab49-9699b16ce004",
+      "docType": "kicad_pcb",
+      "path": "scratch/clean_step4.kicad_pcb"
+    },
+    {
+      "docId": "75b8b5bd-6b17-4220-9f81-041f5238c472",
+      "docType": "kicad_pcb",
+      "path": "scratch/foc_v2_clean_d_shape.kicad_pcb"
+    },
+    {
+      "docId": "416a43e5-ac75-48c3-89b8-4f63c2c40f23",
+      "docType": "kicad_pcb",
+      "path": "scratch/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "e7fa9b6c-2c9e-48fc-a7c4-b39b253b52ff",
+      "docType": "kicad_pro",
+      "path": "scratch/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "40b00813-ab97-44a7-af5e-b717906c3643",
+      "docType": "kicad_pcb",
+      "path": "scratch/foc_v2_orig.kicad_pcb"
+    },
+    {
+      "docId": "3191bc40-bdb0-4cc9-8898-9e289bc7316a",
+      "docType": "kicad_pcb",
+      "path": "scratch/git_pcb.kicad_pcb"
+    },
+    {
+      "docId": "e515298d-d9eb-43a7-9bca-416729fb8ae6",
+      "docType": "kicad_pcb",
+      "path": "scratch/git_raw.kicad_pcb"
+    },
+    {
+      "docId": "951083f8-fe08-475c-9c3a-6497e44a39ad",
+      "docType": "kicad_pcb",
+      "path": "scratch/pcb_step1.kicad_pcb"
+    },
+    {
+      "docId": "abedb398-0377-47e7-99dd-f896212b0ab1",
+      "docType": "kicad_pcb",
+      "path": "scratch/pcb_step2.kicad_pcb"
+    },
+    {
+      "docId": "b7014271-a5a1-4cb1-9e79-a0b3f55617d2",
+      "docType": "kicad_pcb",
+      "path": "scratch/pcb_step3.kicad_pcb"
+    },
+    {
+      "docId": "24226500-3421-4eaf-a490-c75b4bf3e94b",
+      "docType": "kicad_pcb",
+      "path": "scratch/refined_step5.kicad_pcb"
+    },
+    {
+      "docId": "5ed25041-1984-468c-b960-1a4663b2ff03",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_d_shape_120.kicad_pcb"
+    },
+    {
+      "docId": "7cd1b628-2edf-444f-90ca-f3e9b4ef3683",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_d_shape.kicad_pcb"
+    },
+    {
+      "docId": "7f48f9b5-566c-4c86-a55a-37248de4421e",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_edge_drc.kicad_pcb"
+    },
+    {
+      "docId": "c34848e0-cfe0-44e5-b3c4-e9bc3a5d90b7",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_edge.kicad_pcb"
+    },
+    {
+      "docId": "2a1ff409-7796-4268-8de3-9091476a0316",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_pure_circle.kicad_pcb"
+    },
+    {
+      "docId": "b42741ce-e084-4d3f-9883-151adc0ddb82",
+      "docType": "kicad_pcb",
+      "path": "scratch/test_via.kicad_pcb"
+    },
+    {
+      "docId": "80968257-d2fe-470d-b189-84885089dd3c",
+      "docType": "kicad_pcb",
+      "path": "scratch/unrouted_step5.kicad_pcb"
+    },
+    {
+      "docId": "3fc435c6-185e-4112-a98c-07ff689703d8",
+      "docType": "lib_table",
+      "path": "sym-lib-table"
+    },
+    {
+      "docId": "570e2ea9-24a6-47e1-bd1e-a18d05e75a16",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/before/communication.kicad_sch"
+    },
+    {
+      "docId": "b24a5ab2-200e-4208-a36c-6ac3f2a38594",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-full-schematic-fix/before/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "621c8671-4c26-45ca-89bd-e11c19178297",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-full-schematic-fix/before/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "3f07514b-835c-474b-b4c6-55193e68ef03",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/before/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "149c7915-6298-49cc-989d-92575c536966",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/before/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "0ca5df78-c85c-4581-b26e-f9c5c28a2414",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/before/hall.kicad_sch"
+    },
+    {
+      "docId": "0768fe9d-9a86-405d-a69e-4eb63aead409",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/before/MCU.kicad_sch"
+    },
+    {
+      "docId": "f8c1041a-79ef-4753-942b-305f01c3997d",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/communication.kicad_sch"
+    },
+    {
+      "docId": "a5c54e44-7bba-4b1e-88a0-91b53a13cb7a",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "24dbc073-3018-4ede-9bf4-234f90ce2488",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "7c1795cc-278a-485c-9e4c-373194d335d0",
+      "docType": "symbol_lib",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/foc_v2.kicad_sym"
+    },
+    {
+      "docId": "1f5f8dd8-9f54-4e73-bdfc-1f55617c146e",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "c6b5c45a-1881-41d4-b1c8-02142bed0a7e",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/hall.kicad_sch"
+    },
+    {
+      "docId": "a39b7b5c-a69f-49e8-942e-0bc3da090c9f",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/MCU.kicad_sch"
+    },
+    {
+      "docId": "c27afb46-2f0e-47af-9db7-601fd89491cb",
+      "docType": "lib_table",
+      "path": "work/2026-11-13-full-schematic-fix/candidate/sym-lib-table"
+    },
+    {
+      "docId": "df37121d-1b5a-4f55-8b36-2150f645ca85",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-0p4-control-vias.kicad_pcb"
+    },
+    {
+      "docId": "2bf4c6c0-9c59-4f1e-922c-3e5468f8f446",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/before/communication.kicad_sch"
+    },
+    {
+      "docId": "20a0527b-b95e-4368-a7de-7d4c204900a9",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-driver-move.kicad_pcb"
+    },
+    {
+      "docId": "777b159b-9550-47fc-b67f-c5f727477031",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "dcc25ee4-0605-4ee2-b9f0-7568bec111c0",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/before/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "5b0dfaf2-af3b-4076-ba34-b247deff37fd",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/before/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "92cf56f8-a276-4362-9483-67dd681365fa",
+      "docType": "symbol_lib",
+      "path": "work/2026-11-13-pcb-layout/before/foc_v2.kicad_sym"
+    },
+    {
+      "docId": "40206906-43be-414e-9e10-67fb75a25d34",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-fr19.kicad_pcb"
+    },
+    {
+      "docId": "fdacbd64-afae-4418-9acb-fb0a48283488",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/before/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "3714879e-9dd9-409b-ab33-e73fc5e4d63e",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-grid.kicad_pcb"
+    },
+    {
+      "docId": "4d4977ef-879b-4dc3-b814-247c1929f701",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-guide-repair.kicad_pcb"
+    },
+    {
+      "docId": "91a0cc2c-b7ca-49e0-ba96-85c783f1fa3a",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/before/hall.kicad_sch"
+    },
+    {
+      "docId": "425c7fd4-cd4d-4c64-86a6-f536ecaac61b",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-local-fanout.kicad_pcb"
+    },
+    {
+      "docId": "b875c978-0e9d-4dc4-8c31-7cfeef1dd40d",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/before/MCU.kicad_sch"
+    },
+    {
+      "docId": "c11da53f-d8a0-46a7-9c85-1afad000235a",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-publish-live/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "b1dc34e0-3e04-42dc-af1b-ff7b42168b7c",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/before-publish-live/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "90f324b3-f923-4f86-b7a5-6ef0d8b93f2f",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-session.kicad_pcb"
+    },
+    {
+      "docId": "eadb5596-b3b5-4a11-a31c-455d97fe126e",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/before-session.kicad_pro"
+    },
+    {
+      "docId": "712c4b64-fbd8-40ee-a1a4-204e12414dee",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-small-via-autoroute.kicad_pcb"
+    },
+    {
+      "docId": "a628c0ca-8006-4a53-ae6a-e2c50402cea8",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/before-supply-reroute.kicad_pcb"
+    },
+    {
+      "docId": "40ce6e87-d34a-4b1a-b7e3-49dffaa2c0f4",
+      "docType": "lib_table",
+      "path": "work/2026-11-13-pcb-layout/before/sym-lib-table"
+    },
+    {
+      "docId": "1977ace3-0f87-4bc3-a897-fb5f1a086309",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/candidate/communication.kicad_sch"
+    },
+    {
+      "docId": "c373c43d-0f26-45c7-a9c0-fbcd8db1bfa9",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "850d48ca-e663-40e9-abd6-c8aaef54541b",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "d3012bc9-30db-4510-a6d7-2dad56847771",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "88045e5e-a0d9-4ae6-8826-f61ab0e6042b",
+      "docType": "symbol_lib",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.kicad_sym"
+    },
+    {
+      "docId": "6c916026-f357-42d3-a172-0bd63346e0dc",
+      "docType": "footprint",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.pretty/AMASS_XT30PW-M_Edge_NoSilk.kicad_mod"
+    },
+    {
+      "docId": "71410ed1-5c8d-452a-9157-ff24ac325990",
+      "docType": "footprint",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.pretty/MA730_QFN16_3x3.kicad_mod"
+    },
+    {
+      "docId": "dfe4cfd2-b7bb-4dbe-9c0f-07240bddf096",
+      "docType": "footprint",
+      "path": "work/2026-11-13-pcb-layout/candidate/foc_v2.pretty/NetTie_Kelvin.kicad_mod"
+    },
+    {
+      "docId": "853fd6c3-f507-4e96-98ae-cf5d7ea9bf9a",
+      "docType": "lib_table",
+      "path": "work/2026-11-13-pcb-layout/candidate/fp-lib-table"
+    },
+    {
+      "docId": "4a79524e-3251-4fbb-901d-cf281615273c",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/candidate/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "057ebe98-f44e-4288-a87f-eb61e8616b2b",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/candidate/hall.kicad_sch"
+    },
+    {
+      "docId": "42821409-4976-42cd-a039-15c6c95200bc",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/candidate/MCU.kicad_sch"
+    },
+    {
+      "docId": "2bcccfce-6f19-4edb-a17a-27c4fcf5d9c7",
+      "docType": "lib_table",
+      "path": "work/2026-11-13-pcb-layout/candidate/sym-lib-table"
+    },
+    {
+      "docId": "380857fb-0276-49ef-8b8c-63db350ff75a",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/clean-power-seed.kicad_pcb"
+    },
+    {
+      "docId": "eb06827b-7ed8-4989-a9c2-13e6f919182d",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/clean-power-seed.kicad_pro"
+    },
+    {
+      "docId": "3b2dccc2-8a29-433a-ad76-c34e2f64d587",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/fixed-seed.kicad_pcb"
+    },
+    {
+      "docId": "ee30bde3-1d72-4690-96e7-63f126775f5b",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/fixed-seed.kicad_pro"
+    },
+    {
+      "docId": "09b40919-1783-4db6-bd47-dddcb47caefa",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/placed.kicad_pcb"
+    },
+    {
+      "docId": "521ffa11-effe-4219-941f-30ca84393673",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/placed.kicad_pro"
+    },
+    {
+      "docId": "391547f9-7bd1-4e3c-a747-73dea3af6dcd",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/power-routed.kicad_pcb"
+    },
+    {
+      "docId": "52ad893b-c90a-4d64-ad7c-ef8d6398b483",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/power-routed.kicad_pro"
+    },
+    {
+      "docId": "440e6370-3f28-45d6-9512-d1768f89bb8b",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/publish-backup/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "05e6ae45-2318-446e-8b48-d8c6e53f4207",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/publish-backup/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "507121ac-77db-49b5-8d66-4a3a32e78771",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/publish-backup/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "f861ad04-8c1a-456d-a04a-f7cacaca15dd",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/publish-backup/hall.kicad_sch"
+    },
+    {
+      "docId": "90e06f88-f47e-4143-b073-6f3fdc3dc09c",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-pcb-layout/publish-backup/MCU.kicad_sch"
+    },
+    {
+      "docId": "4f14bdb0-c2f9-4893-bcfb-a4a18b39b56c",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/routed-stage1.kicad_pcb"
+    },
+    {
+      "docId": "f3eb68f8-97e6-4f8f-86f0-3bd72a74da62",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/routed-stage1.kicad_pro"
+    },
+    {
+      "docId": "32ce0368-acb8-4f5d-a1d5-888100f537cd",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-pcb-layout/routed-stage2.kicad_pcb"
+    },
+    {
+      "docId": "8142c6bc-d78a-408e-bee0-c5c6f5c2b56a",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-pcb-layout/routed-stage2.kicad_pro"
+    },
+    {
+      "docId": "5d794781-1c0a-4d08-85e8-77e40e76a1ce",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/before/communication.kicad_sch"
+    },
+    {
+      "docId": "9ddd4679-ed69-434a-9632-424d2511c64a",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-single-motor-spi/before/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "fe6cacbd-859a-4ae8-ab94-bb09e5a3d8da",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-single-motor-spi/before/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "59244b57-7e06-4dca-9dd2-27bdacacbd70",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/before/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "b16ab5af-654c-4a5e-8f9c-405524798c55",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/before/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "edf0280a-e7d8-49c1-b32c-70b91bea8b9f",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/before/hall.kicad_sch"
+    },
+    {
+      "docId": "f6b99a4b-1610-4394-97c8-3632245659e0",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/before/MCU.kicad_sch"
+    },
+    {
+      "docId": "165f8b34-b32d-4da4-b178-b2ade53bf5e9",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/candidate/communication.kicad_sch"
+    },
+    {
+      "docId": "5a7a21b8-3e67-48b5-ba5a-48386ce7a545",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-single-motor-spi/candidate/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "a5540eff-aec9-48b4-8074-572e73a469f0",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/candidate/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "6490a56f-d8da-4b20-8557-f83c7b2987d6",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/candidate/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "d07c67c7-a5c7-478d-9c7b-37b1cc309814",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/candidate/hall.kicad_sch"
+    },
+    {
+      "docId": "9e51ae18-ca65-4729-97b7-abd53247457e",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/candidate/MCU.kicad_sch"
+    },
+    {
+      "docId": "4b6e2244-9155-4b0a-993f-6de184d68f31",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/communication.kicad_sch"
+    },
+    {
+      "docId": "70a88451-149c-43e9-95ab-5b3b5d229077",
+      "docType": "kicad_pcb",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "c0dac745-fff7-46e8-8ed5-a5bfd229ccb0",
+      "docType": "kicad_pro",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "873ad62d-27a2-4f2d-81c5-f06b4af35328",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "4af3e4f8-9eb8-4d99-8346-d414801bbb86",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "62dad3b2-99c8-435d-94f7-ed5d1b1902b0",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/hall.kicad_sch"
+    },
+    {
+      "docId": "44b61e7f-28b5-44c1-89c6-296108d7c56e",
+      "docType": "kicad_sch",
+      "path": "work/2026-11-13-single-motor-spi/saved-before/MCU.kicad_sch"
+    },
+    {
+      "docId": "d65d07e8-0919-40f6-a2f8-016e21fbcbcd",
+      "docType": "kicad_sch",
+      "path": "work/encoder-spi2-pads/communication.kicad_sch"
+    },
+    {
+      "docId": "713e42a5-467e-4299-84d6-b21ad1735a99",
+      "docType": "design_rules",
+      "path": "work/encoder-spi2-pads/foc_v2.kicad_dru"
+    },
+    {
+      "docId": "0dd3b6c2-b918-45d7-8c97-b84ff002832d",
+      "docType": "kicad_pcb",
+      "path": "work/encoder-spi2-pads/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "6735c99a-ddff-459f-9d9d-70e1fd94b068",
+      "docType": "kicad_pro",
+      "path": "work/encoder-spi2-pads/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "a1ffc717-6524-466f-bde8-f442e76833b7",
+      "docType": "kicad_sch",
+      "path": "work/encoder-spi2-pads/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "bf646e3b-2ae2-43c8-ba90-1100fac57737",
+      "docType": "symbol_lib",
+      "path": "work/encoder-spi2-pads/foc_v2.kicad_sym"
+    },
+    {
+      "docId": "e940706d-d175-4f50-96e6-cd9a7e92e339",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/AMASS_XT30PW-M_Edge_NoSilk.kicad_mod"
+    },
+    {
+      "docId": "84cc6fb1-877c-43b3-9ab8-2629f7d3457e",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/C_TDK_CGA6_SoftTerm_1210.kicad_mod"
+    },
+    {
+      "docId": "d75cd1f2-b332-4614-b7e6-0a1048649916",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/C_TDK_CKG57N_6.0x5.0mm.kicad_mod"
+    },
+    {
+      "docId": "d3099f3a-8aea-42ce-bc4d-ebac523352aa",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/Encoder_SPI_SolderPads_1x06_P2.20mm.kicad_mod"
+    },
+    {
+      "docId": "2ce7c832-ed2e-4b7f-95a2-e570e569d032",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/MA730_QFN16_3x3.kicad_mod"
+    },
+    {
+      "docId": "1de0b7c9-ecf2-4a69-a046-15b0cb39973c",
+      "docType": "footprint",
+      "path": "work/encoder-spi2-pads/foc_v2.pretty/NetTie_Kelvin.kicad_mod"
+    },
+    {
+      "docId": "e31b03a8-fd7f-414e-8078-dfaacf13111a",
+      "docType": "lib_table",
+      "path": "work/encoder-spi2-pads/fp-lib-table"
+    },
+    {
+      "docId": "be508228-fd83-4cf0-94c6-58586a69abda",
+      "docType": "kicad_sch",
+      "path": "work/encoder-spi2-pads/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "a7c548ae-9174-49e1-b7e2-800771653c49",
+      "docType": "kicad_sch",
+      "path": "work/encoder-spi2-pads/hall.kicad_sch"
+    },
+    {
+      "docId": "a353394a-188e-4baf-b6d4-ef72d58e0a1d",
+      "docType": "kicad_sch",
+      "path": "work/encoder-spi2-pads/MCU.kicad_sch"
+    },
+    {
+      "docId": "ccf7a078-85a3-4e00-8873-67c2bba4a63e",
+      "docType": "lib_table",
+      "path": "work/encoder-spi2-pads/sym-lib-table"
+    },
+    {
+      "docId": "d52ed236-373b-45f4-b218-50ce085a380c",
+      "docType": "kicad_sch",
+      "path": "work/layout-67p5/communication.kicad_sch"
+    },
+    {
+      "docId": "ba371153-4be4-4f25-91fe-e96874136f0b",
+      "docType": "kicad_pcb",
+      "path": "work/layout-67p5/foc_v2.kicad_pcb"
+    },
+    {
+      "docId": "9fd907a8-c39f-4f84-a743-1f591580f897",
+      "docType": "kicad_pro",
+      "path": "work/layout-67p5/foc_v2.kicad_pro"
+    },
+    {
+      "docId": "fdbf93bc-f6ec-4b8f-aa34-fe38c658fcfb",
+      "docType": "kicad_sch",
+      "path": "work/layout-67p5/foc_v2.kicad_sch"
+    },
+    {
+      "docId": "09005045-60b1-439b-9901-77fc09e95d59",
+      "docType": "symbol_lib",
+      "path": "work/layout-67p5/foc_v2.kicad_sym"
+    },
+    {
+      "docId": "95a911bb-4453-4e6c-835c-b9401a9c8fce",
+      "docType": "footprint",
+      "path": "work/layout-67p5/foc_v2.pretty/AMASS_XT30PW-M_Edge_NoSilk.kicad_mod"
+    },
+    {
+      "docId": "22cd51f8-e4b5-4ca1-a7ae-a75b85a304dc",
+      "docType": "footprint",
+      "path": "work/layout-67p5/foc_v2.pretty/C_TDK_CGA6_SoftTerm_1210.kicad_mod"
+    },
+    {
+      "docId": "71163382-4425-46c5-941a-3a9f8b04aa88",
+      "docType": "footprint",
+      "path": "work/layout-67p5/foc_v2.pretty/C_TDK_CKG57N_6.0x5.0mm.kicad_mod"
+    },
+    {
+      "docId": "b9fa043c-0646-48eb-bdc4-1861913b581c",
+      "docType": "footprint",
+      "path": "work/layout-67p5/foc_v2.pretty/MA730_QFN16_3x3.kicad_mod"
+    },
+    {
+      "docId": "86ab66f5-52da-4ff7-8126-eaa85a667a77",
+      "docType": "footprint",
+      "path": "work/layout-67p5/foc_v2.pretty/NetTie_Kelvin.kicad_mod"
+    },
+    {
+      "docId": "08bb0aa6-aaa0-47a4-b718-5cf434b7b61b",
+      "docType": "lib_table",
+      "path": "work/layout-67p5/fp-lib-table"
+    },
+    {
+      "docId": "bd08fa05-23aa-4b6e-b891-60f0a50c6e20",
+      "docType": "kicad_sch",
+      "path": "work/layout-67p5/gatedrv.kicad_sch"
+    },
+    {
+      "docId": "474abeaf-68c3-4ed0-b30b-1576fedc24f9",
+      "docType": "kicad_sch",
+      "path": "work/layout-67p5/hall.kicad_sch"
+    },
+    {
+      "docId": "c0694123-4d1d-47cc-b5b7-0a1b4e863937",
+      "docType": "kicad_sch",
+      "path": "work/layout-67p5/MCU.kicad_sch"
+    },
+    {
+      "docId": "a93c14fc-a771-4021-8f7d-ccfdfdb1a7d9",
+      "docType": "lib_table",
+      "path": "work/layout-67p5/sym-lib-table"
+    }
+  ],
+  "ownerId": 143,
+  "projectId": "19a8da7b-0008-4f65-89bd-1bf7f59ee26f"
+}

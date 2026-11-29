@@ -1,0 +1,4 @@
+(sym_lib_table
+(lib (name "foc_v2") (type "KiCad") (uri "${KIPRJMOD}/foc_v2.kicad_sym") (options "") (descr ""))
+(lib (name "Generated") (type "KiCad") (uri "${KIPRJMOD}/Generated.kicad_sym") (options "") (descr "USB-C symbol with shield pad SH"))
+)

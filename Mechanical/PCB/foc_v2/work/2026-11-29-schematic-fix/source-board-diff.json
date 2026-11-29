@@ -1,0 +1,9 @@
+[
+  {
+    "ref": "H2",
+    "boardValue": "MountingHole",
+    "sourceValue": "MountingHole",
+    "boardFootprint": "MountingHole_2.7mm_M2.5",
+    "sourceFootprint": "MountingHole:MountingHole_3.2mm_M3"
+  }
+]

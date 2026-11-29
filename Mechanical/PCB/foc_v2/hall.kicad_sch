@@ -1,8 +1,8 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.0")
-	(uuid "a1a59766-06a4-4d13-b79d-e6b723897116")
+	(generator_version "10.99")
+	(uuid "a15f7fdf-f0b6-4e10-8d13-8701cb4a65d9")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -1617,6 +1617,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 64.77 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c85eb40a-f68b-45bd-b90e-a4419ff2bdb7")
 		)
@@ -1699,6 +1710,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:+3V3"
+			(at 111.76 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd25d2a3-884c-4d62-bed7-800a85e60572")
 		)
@@ -1767,6 +1789,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 73.66 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+3V3"
 			(at 73.66 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -1855,6 +1888,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 92.71 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "462fff69-b453-4519-8661-cec7580193b6")
 		)
@@ -1924,6 +1968,28 @@
 			)
 		)
 		(property "Description" "Magnetic rotary angle sensor, 14-bit, SPI interface, ABZ, PWM, QFN-16"
+			(at 73.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Monolithic Power Systems"
+			(at 73.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Sensor_Magnetic:MA730"
 			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2094,6 +2160,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 111.76 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1bffc85b-8dfc-4440-b6e1-010885722b0e")
 		)
@@ -2165,6 +2242,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 53.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2253,6 +2341,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 73.66 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74e0cde6-100d-436c-9624-bcbaca981c0a")
 		)
@@ -2321,6 +2420,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 92.71 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:TestPoint"
 			(at 92.71 71.12 0)
 			(hide yes)
 			(show_name no)

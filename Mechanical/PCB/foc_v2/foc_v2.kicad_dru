@@ -56,3 +56,6 @@
 (rule "DRV8323 VS and FB pad clearance"
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('IC1') && B.memberOfFootprint('IC1') && ((A.NetName == 'VS' && B.NetName == 'Net-(IC1-FB)') || (B.NetName == 'VS' && A.NetName == 'Net-(IC1-FB)'))")
     (constraint clearance (min 0.20mm)))
+(rule "Courtyard clearance 1"
+	(constraint courtyard_clearance (min 1mm))
+)

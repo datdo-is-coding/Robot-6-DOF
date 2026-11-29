@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.0")
+	(generator_version "10.99")
 	(uuid "b5c0d4be-7ad7-4dae-8125-334a612efd8d")
 	(paper "A4")
 	(lib_symbols
@@ -102,6 +102,7 @@
 					)
 				)
 			)
+			(symbol "MountingHole_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -137,30 +138,6 @@
 			(justify left)
 		)
 		(uuid "e15aa559-4025-4db0-a00c-3ecbe6629c4a")
-	)
-	(no_connect
-		(at 110.49 104.14)
-		(uuid "0b9095ac-f08e-4db2-9715-039020e4bc7b")
-	)
-	(no_connect
-		(at 110.49 96.52)
-		(uuid "1caf1f80-682c-46ca-90dd-0fe387487c72")
-	)
-	(no_connect
-		(at 110.49 121.92)
-		(uuid "4463fcbb-900d-48a9-9c88-6c607da2197c")
-	)
-	(no_connect
-		(at 110.49 101.6)
-		(uuid "5437c8f2-0b3c-4d90-be1a-bfe22b2e6435")
-	)
-	(no_connect
-		(at 110.49 106.68)
-		(uuid "988bc433-5b5d-438d-a7d9-c5084680894e")
-	)
-	(no_connect
-		(at 110.49 124.46)
-		(uuid "c205b121-c68b-4547-937b-4ff927e96ecc")
 	)
 	(wire
 		(pts
@@ -476,7 +453,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 222.25 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -1059,16 +1036,6 @@
 				(justify left)
 			)
 		)
-		(pin "IO_PB2" bidirectional
-			(at 110.49 96.52 180)
-			(uuid "7ba21c17-b7b3-4e3f-9caf-d54340b971aa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "CSA_CAL1" output
 			(at 158.75 124.46 0)
 			(uuid "9c31eaf4-8d70-4351-901c-a41e1bcf5eb0")
@@ -1079,36 +1046,6 @@
 				(justify right)
 			)
 		)
-		(pin "IO_PC5" bidirectional
-			(at 110.49 101.6 180)
-			(uuid "95486a80-54ba-4fa9-b102-09ea2028b8b4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IO_PC15" bidirectional
-			(at 110.49 104.14 180)
-			(uuid "228216ff-705e-474f-88d4-88b9927c35f9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IO_PD2" bidirectional
-			(at 110.49 106.68 180)
-			(uuid "50898f52-abe0-4f1a-a0c9-ec74af5d5dec")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "PV_SENSE" input
 			(at 158.75 129.54 0)
 			(uuid "e8d0c19a-e8a3-4bc8-8b6e-11c7410171e0")
@@ -1117,26 +1054,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "UART1_TX" output
-			(at 110.49 121.92 180)
-			(uuid "ebc0affe-48a5-4089-9a95-7dd55a713921")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "UART1_RX" input
-			(at 110.49 124.46 180)
-			(uuid "74d429c6-0edb-411f-8903-496cfbfdb6e5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "USB_N" bidirectional

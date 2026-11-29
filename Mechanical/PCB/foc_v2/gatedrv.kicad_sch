@@ -1,8 +1,8 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.0")
-	(uuid "2dbea81b-0225-4333-94b4-ebe27267613e")
+	(generator_version "10.99")
+	(uuid "a6fad57a-b954-4850-ba1a-f68065f4a10c")
 	(paper "A3")
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -446,361 +446,6 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:C_Polarized_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.254 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized_Small"
-				(at 0.254 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_Small_0_1"
-				(rectangle
-					(start -1.524 0.6858)
-					(end 1.524 0.3048)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 -0.3048)
-					(end 1.524 -0.6858)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.524) (xy -0.762 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.27) (xy -1.016 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Polarized_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.8542)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.8542)
 					(name ""
 						(effects
 							(font
@@ -3514,6 +3159,7 @@
 					)
 				)
 			)
+			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "power:VS"
@@ -7101,6 +6747,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
+			(at 269.24 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2cd8c5c5-fc0a-4d2d-845f-1c4c7e560bd4")
 		)
@@ -7189,6 +6846,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 307.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8ee57850-7fd9-4e5b-af1f-b11f652eec93")
 		)
@@ -7263,6 +6931,17 @@
 		)
 		(property "Description" ""
 			(at 248.92 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 248.92 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7435,6 +7114,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "MFR" "Texas Instruments"
+			(at 96.52 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "foc_v2:DRV8323RSRGZR"
+			(at 96.52 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "35"
@@ -7656,6 +7357,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 60.96 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36448f6f-6714-47cf-a920-3d85e71570f3")
 		)
@@ -7799,6 +7511,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 302.26 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1bce9eed-518e-4cfa-a5ab-f4f6914e5cbf")
 		)
@@ -7873,6 +7596,17 @@
 		)
 		(property "Description" ""
 			(at 144.78 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 144.78 166.37 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7993,6 +7727,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 264.16 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77fda2bf-9bd6-41bc-9b07-9586e8a74fef")
 		)
@@ -8070,6 +7815,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8adb0364-7d65-4021-9c80-2369e969d424")
 		)
@@ -8136,6 +7892,17 @@
 		)
 		(property "Description" ""
 			(at 104.14 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 104.14 49.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8266,6 +8033,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 307.34 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d01bebb1-ab69-4bf1-aa24-300ca5eb077c")
 		)
@@ -8340,6 +8118,17 @@
 		)
 		(property "Description" ""
 			(at 149.86 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 149.86 214.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8460,6 +8249,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 312.42 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ba708b57-8120-4a1c-a0e4-761a2bf70e91")
 		)
@@ -8537,6 +8337,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 106.68 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8682,6 +8493,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 116.84 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "de34d4c4-a9c6-4efc-b6b8-dcaa4a0c6937")
 		)
@@ -8751,6 +8573,17 @@
 			)
 		)
 		(property "Description" "60V 100A NexFET"
+			(at 317.5 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
 			(at 317.5 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8841,6 +8674,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 21.59 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 21.59 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9029,6 +8873,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "611cc2b9-a486-49be-b929-ce0c607bfdd2")
 		)
@@ -9141,6 +8996,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 325.12 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "89d66e32-5eb7-45c0-87e3-74d941855aae")
 		)
@@ -9223,6 +9089,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 195.58 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc459ce5-690e-4849-ba1c-a0caac318008")
 		)
@@ -9292,6 +9169,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 189.23 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9408,6 +9296,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Device:C"
+			(at 360.68 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9531,6 +9430,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
+			(at 223.52 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9723,6 +9633,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 50.8 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e38d5433-b930-4053-b34c-361f33a9b779")
 		)
@@ -9797,6 +9718,17 @@
 		)
 		(property "Description" ""
 			(at 133.35 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+3V3"
+			(at 133.35 157.48 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9927,6 +9859,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 210.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b809c8a9-417d-4d6b-8221-90b3e8550edb")
 		)
@@ -10009,6 +9952,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 132.08 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "70877176-a0da-4d81-957f-e1172572ff77")
 		)
@@ -10077,6 +10031,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 33.02 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10166,6 +10131,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 234.95 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7265a1c6-45d4-468a-a69c-9488556fcafd")
 		)
@@ -10234,6 +10210,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 68.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 68.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10315,6 +10302,17 @@
 		)
 		(property "Description" ""
 			(at 165.1 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+3V3"
+			(at 165.1 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10467,6 +10465,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 88.9 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c7636a16-d574-4df6-a7b1-b586ae8b1b84")
 		)
@@ -10533,6 +10542,17 @@
 			)
 		)
 		(property "Description" "60V 100A NexFET"
+			(at 317.5 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
 			(at 317.5 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10626,6 +10646,17 @@
 		)
 		(property "Description" ""
 			(at 182.88 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 182.88 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10746,6 +10777,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
+			(at 215.9 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -10897,6 +10939,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Diode:SS16"
+			(at 116.84 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b85e6a81-0ced-4c47-8562-fc1395a94b6c")
 		)
@@ -10971,6 +11024,17 @@
 		)
 		(property "Description" ""
 			(at 34.29 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:Conn_01x02_Pin"
+			(at 34.29 190.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11059,6 +11123,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 83.82 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f72e92e-0fbb-4784-974e-2eaccaf90726")
 		)
@@ -11136,6 +11211,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 30.48 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5ea1126a-1545-4fb6-a97f-02c467cf4fa8")
 		)
@@ -11202,6 +11288,17 @@
 			)
 		)
 		(property "Description" "Gate Resistor"
+			(at 259.08 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
 			(at 259.08 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11358,6 +11455,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 71.12 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1f36c450-7d94-4af8-b052-a430d2b1ac68")
 		)
@@ -11473,6 +11581,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 312.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0925b8ff-7ad3-4f02-a382-e98a293dd387")
 		)
@@ -11551,6 +11670,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 210.82 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62b4d766-3dce-40b2-a56f-bdaedaa2d5e3")
 		)
@@ -11617,6 +11747,17 @@
 			)
 		)
 		(property "Description" "Gate Resistor"
+			(at 259.08 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
 			(at 259.08 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -11742,6 +11883,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 264.16 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fc4dec21-6094-46ed-85c0-d789c6e736e9")
 		)
@@ -11811,6 +11963,17 @@
 			)
 		)
 		(property "Description" "Gate Resistor"
+			(at 307.34 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
 			(at 307.34 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11903,6 +12066,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 248.92 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36353511-7592-49ae-97e3-80b2e0bdec70")
 		)
@@ -11971,6 +12145,17 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 77.47 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:PWR_FLAG"
 			(at 77.47 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12060,6 +12245,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 281.94 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "07a6b538-043b-4881-b702-a84b60067d21")
 		)
@@ -12126,6 +12322,17 @@
 			)
 		)
 		(property "Description" "Motor Phase Output"
+			(at 284.48 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:TestPoint"
 			(at 284.48 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -12279,6 +12486,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 173.99 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a11c01d7-3f1f-48c9-b587-1ad1e82cff26")
 		)
@@ -12353,6 +12571,17 @@
 		)
 		(property "Description" ""
 			(at 242.57 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 242.57 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12507,6 +12736,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 256.54 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16d7033d-c0da-431f-889b-9a7c3052e11c")
 		)
@@ -12581,6 +12821,17 @@
 		)
 		(property "Description" ""
 			(at 91.44 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 91.44 204.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12666,6 +12917,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 60.96 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39b10efc-4702-4950-9dc0-101e1be22679")
 		)
@@ -12737,6 +12999,17 @@
 		)
 		(property "Description" ""
 			(at 190.5 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 190.5 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12888,6 +13161,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 233.68 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55eeea6c-4ae4-4443-b0e2-5017da7f2216")
 		)
@@ -12957,6 +13241,17 @@
 			)
 		)
 		(property "Description" "Motor Phase Output"
+			(at 332.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:TestPoint"
 			(at 332.74 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -13110,6 +13405,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 325.12 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77863491-b1b8-44d5-9457-927477fbdd94")
 		)
@@ -13181,6 +13487,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 167.64 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+5V"
 			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13345,6 +13662,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:L"
+			(at 97.79 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c2fd3871-42f8-4015-83a3-d4622d0821b4")
 		)
@@ -13425,6 +13753,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Connector:TestPoint"
+			(at 149.86 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "541152eb-a751-421a-8f23-5597e56fc61d")
 		)
@@ -13496,6 +13835,17 @@
 		)
 		(property "Description" ""
 			(at 228.6 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 228.6 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13619,6 +13969,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 165.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "648e14d6-0e14-4199-b61d-e4edf0772582")
 		)
@@ -13734,6 +14095,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 133.35 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95ba662e-2ace-440a-ba0b-93721d385691")
 		)
@@ -13846,6 +14218,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Device:C"
+			(at 149.86 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14008,6 +14391,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 33.02 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4f32ee08-e1b9-4100-b8e9-bd6789adea5d")
 		)
@@ -14123,6 +14517,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 154.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73028a12-6892-44a8-9d6f-016921890f58")
 		)
@@ -14199,6 +14604,17 @@
 		)
 		(property "Description" ""
 			(at 59.69 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:PWR_FLAG"
+			(at 59.69 190.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14313,6 +14729,17 @@
 			(effects
 				(font
 					(size 1 1)
+				)
+			)
+		)
+		(property "Library_ID" "Device:C"
+			(at 233.68 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14441,6 +14868,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 259.08 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af39064f-3308-4477-b802-dc5735d30edc")
 		)
@@ -14556,6 +14994,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 215.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97112886-ec5c-43b4-a9f3-5091c61ae4ca")
 		)
@@ -14632,6 +15081,17 @@
 		)
 		(property "Description" ""
 			(at 50.8 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:PWR_FLAG"
+			(at 50.8 198.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14782,6 +15242,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 83.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e84b95e7-4547-4590-81d5-a2cc114d4324")
 		)
@@ -14864,6 +15335,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:+3V3"
+			(at 173.99 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6032edd2-476e-4fc4-a43a-fd89e89a3ade")
 		)
@@ -14932,6 +15414,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VS\""
+			(at 21.59 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:VS"
 			(at 21.59 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -15021,6 +15514,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 52.07 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c4040c3-14f5-4094-8122-fa5b3ec3fd85")
 		)
@@ -15095,6 +15599,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 119.38 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "364de067-3e42-4431-8444-b672716cf357")
 		)
@@ -15161,6 +15676,17 @@
 			)
 		)
 		(property "Description" "60V 100A NexFET"
+			(at 269.24 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
 			(at 269.24 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -15251,6 +15777,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 163.83 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+3V3"
 			(at 163.83 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -15403,6 +15940,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 175.26 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f223206-cc91-4f6b-bf47-6a5d6165cf1e")
 		)
@@ -15475,6 +16023,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 184.15 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -15586,6 +16145,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 173.99 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8e416abc-9b28-4230-8f0e-608b21159578")
 		)
@@ -15655,6 +16225,17 @@
 			)
 		)
 		(property "Description" "Gate Resistor"
+			(at 210.82 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
 			(at 210.82 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15788,6 +16369,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 320.04 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e3d55c29-37fa-4226-8277-335476691d54")
 		)
@@ -15857,6 +16449,17 @@
 			)
 		)
 		(property "Description" "60V 100A NexFET"
+			(at 220.98 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
 			(at 220.98 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -15950,6 +16553,17 @@
 		)
 		(property "Description" ""
 			(at 132.08 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:R"
+			(at 132.08 208.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16081,6 +16695,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97c29317-1a2c-4118-ad8e-b2acc16b80b2")
 		)
@@ -16155,6 +16780,17 @@
 		)
 		(property "Description" ""
 			(at 45.72 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 45.72 200.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16241,6 +16877,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 116.84 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a867c092-7121-44e6-8d1f-7e7da363884b")
 		)
@@ -16308,6 +16955,17 @@
 		)
 		(property "Description" ""
 			(at 325.12 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 325.12 213.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16428,6 +17086,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 144.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cbcc3d74-7062-42da-bd6d-36593d6bf139")
 		)
@@ -16502,6 +17171,17 @@
 		)
 		(property "Description" ""
 			(at 274.32 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 274.32 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16702,6 +17382,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 21.59 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dad27acb-f739-4b4f-be9b-432cbc1a8e6d")
 		)
@@ -16771,6 +17462,17 @@
 			)
 		)
 		(property "Description" "Motor Phase Output"
+			(at 236.22 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Connector:TestPoint"
 			(at 236.22 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16852,6 +17554,17 @@
 		)
 		(property "Description" ""
 			(at 132.08 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 132.08 214.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17003,6 +17716,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 279.4 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "00b01253-6681-44ee-8899-2919121a905c")
 		)
@@ -17072,6 +17796,17 @@
 			)
 		)
 		(property "Description" "60V 100A NexFET"
+			(at 220.98 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Transistor_FET:CSD18532Q5B"
 			(at 220.98 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -17172,6 +17907,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:GND"
+			(at 44.45 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fba4e588-376c-45e0-b935-e7cfa317f6cb")
 		)
@@ -17243,6 +17989,17 @@
 		)
 		(property "Description" ""
 			(at 91.44 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:D_Zener"
+			(at 91.44 198.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17397,6 +18154,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:C"
+			(at 210.82 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c0f1d8f7-8c89-4ff9-824b-c7323eabe499")
 		)
@@ -17471,6 +18239,17 @@
 		)
 		(property "Description" ""
 			(at 137.16 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "Device:NetTie_2"
+			(at 137.16 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17558,6 +18337,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 210.82 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7adf8e30-3bbf-42ad-b5c1-bf65355a50e1")
 		)
@@ -17629,6 +18419,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 68.58 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:+5V"
 			(at 68.58 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17805,6 +18606,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 88.9 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "40a7bec0-982a-48ff-b43e-2b3a2400c6de")
 		)
@@ -17974,6 +18786,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 88.9 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7aac2b95-c998-447b-b6d9-b7192b102f57")
 		)
@@ -18045,6 +18868,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VS\""
+			(at 59.69 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:VS"
 			(at 59.69 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18134,6 +18968,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 91.44 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a911cd35-667e-4a54-92de-94fddefab9a4")
 		)
@@ -18205,6 +19050,17 @@
 		)
 		(property "Description" ""
 			(at 154.94 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
+			(at 154.94 166.37 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18292,6 +19148,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "Device:R"
+			(at 132.08 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92dbf4fb-116a-40af-b134-d43f994203e5")
 		)
@@ -18370,6 +19237,17 @@
 				)
 			)
 		)
+		(property "Library_ID" "power:VS"
+			(at 30.48 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7857dde1-8304-43c8-a4ad-37da4d4e6ff5")
 		)
@@ -18438,6 +19316,17 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Library_ID" "power:GND"
 			(at 88.9 55.88 0)
 			(hide yes)
 			(show_name no)

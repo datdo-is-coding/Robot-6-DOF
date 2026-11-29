@@ -1,0 +1,91 @@
+{
+  "components": 148,
+  "pin_assignments": 451,
+  "pin_connection_groups_unchanged": true,
+  "component_values_and_footprints_unchanged": true,
+  "unused_port_renames": {
+    "U1.28": [
+      "/MCU/IO_PB2",
+      "unconnected-(U1-PB2-Pad28)"
+    ],
+    "U1.25": [
+      "/MCU/IO_PC5",
+      "unconnected-(U1-PC5-Pad25)"
+    ],
+    "U1.4": [
+      "/MCU/IO_PC15",
+      "unconnected-(U1-PC15-Pad4)"
+    ],
+    "U1.54": [
+      "/MCU/IO_PD2",
+      "unconnected-(U1-PD2-Pad54)"
+    ],
+    "U1.59": [
+      "/MCU/UART1_RX",
+      "unconnected-(U1-PB7-Pad59)"
+    ],
+    "U1.58": [
+      "/MCU/UART1_TX",
+      "unconnected-(U1-PB6-Pad58)"
+    ]
+  },
+  "unused_mcu_pins": [
+    {
+      "pin": 4,
+      "name": "PC15"
+    },
+    {
+      "pin": 9,
+      "name": "PC1"
+    },
+    {
+      "pin": 16,
+      "name": "PA2"
+    },
+    {
+      "pin": 23,
+      "name": "PA7"
+    },
+    {
+      "pin": 25,
+      "name": "PC5"
+    },
+    {
+      "pin": 26,
+      "name": "PB0"
+    },
+    {
+      "pin": 27,
+      "name": "PB1"
+    },
+    {
+      "pin": 28,
+      "name": "PB2"
+    },
+    {
+      "pin": 37,
+      "name": "PC6"
+    },
+    {
+      "pin": 38,
+      "name": "PC7"
+    },
+    {
+      "pin": 39,
+      "name": "PC8"
+    },
+    {
+      "pin": 54,
+      "name": "PD2"
+    },
+    {
+      "pin": 58,
+      "name": "PB6"
+    },
+    {
+      "pin": 59,
+      "name": "PB7"
+    }
+  ],
+  "erc_violations": 0
+}

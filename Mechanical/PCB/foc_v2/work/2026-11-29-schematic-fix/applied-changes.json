@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"calls\":20,\"change_ids\":[488,489,490,491,492],\"changed\":[{\"document\":\"communication.kicad_sch\",\"items\":264},{\"document\":\"MCU.kicad_sch\",\"items\":240},{\"document\":\"gatedrv.kicad_sch\",\"items\":409},{\"document\":\"hall.kicad_sch\",\"items\":16},{\"document\":\"foc_v2.kicad_sch\",\"items\":88}],\"ok\":true,\"output\":\"SH mapping [('SH', 27.94, 78.74)]\\nMCU.kicad_sch restored\\ngatedrv.kicad_sch restored\\nhall.kicad_sch restored\\ncommunication.kicad_sch restored\\nfoc_v2.kicad_sch restored\\nPower, SPI pin roles and USB shield assertions passed.\\nNo PCB edits requested; source full-hierarchy ERC and netlist parity verified before deployment.\",\"pcb\":\"foc_v2\",\"pcbs\":\"This project has 14 PCBs: \\\"foc_v2\\\", \\\"scratch\\\", \\\"before\\\", \\\"candidate\\\", \\\"2026-11-13-pcb-layout\\\", \\\"before\\\", \\\"before-publish-live\\\", \\\"candidate\\\", \\\"publish-backup\\\", \\\"before\\\", \\\"candidate\\\", \\\"saved-before\\\", \\\"encoder-spi2-pads\\\", \\\"layout-67p5\\\". This call worked on \\\"foc_v2\\\" (none was named: the one used last, else the first). Documents are named inside their PCB; to work on another, pass document as \\\"<PCB name>/board\\\", \\\"<PCB name>/schematic\\\" or \\\"<PCB name>/<sheet>.kicad_sch\\\".\",\"script\":{\"characters\":100113,\"name\":\"restore_verified_schematic_20261129\",\"state\":\"run as stored\"},\"seconds\":2.6,\"undo\":\"undo_changes takes the script's edits back, one document per call, newest first.\"}"
+    }
+  ],
+  "isError": false
+}
