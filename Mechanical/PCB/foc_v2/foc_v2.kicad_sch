@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "b5c0d4be-7ad7-4dae-8125-334a612efd8d")
 	(paper "A4")
 	(lib_symbols
@@ -102,7 +102,6 @@
 					)
 				)
 			)
-			(symbol "MountingHole_1_1")
 			(embedded_fonts no)
 		)
 	)
@@ -201,7 +200,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 33.02) (xy 170.18 33.02)
+			(xy 158.75 33.02) (xy 179.07 33.02)
 		)
 		(stroke
 			(width 0)
@@ -211,7 +210,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 33.02) (xy 170.18 71.12)
+			(xy 179.07 33.02) (xy 179.07 71.12)
 		)
 		(stroke
 			(width 0)
@@ -321,7 +320,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 71.12) (xy 158.75 71.12)
+			(xy 179.07 71.12) (xy 158.75 71.12)
 		)
 		(stroke
 			(width 0)

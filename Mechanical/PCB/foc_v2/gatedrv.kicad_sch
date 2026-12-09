@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "a6fad57a-b954-4850-ba1a-f68065f4a10c")
 	(paper "A3")
 	(lib_symbols
@@ -3159,7 +3159,6 @@
 					)
 				)
 			)
-			(symbol "PWR_FLAG_1_1")
 			(embedded_fonts no)
 		)
 		(symbol "power:VS"
@@ -3567,6 +3566,12 @@
 		(uuid "78474dd0-517c-424c-b079-58d0c1933476")
 	)
 	(junction
+		(at 163.83 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "787e9bbc-2ee6-4702-9769-cd09e56acef4")
+	)
+	(junction
 		(at 149.86 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3577,12 +3582,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "799cd91f-6e32-4993-a203-d863542ac259")
-	)
-	(junction
-		(at 163.83 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c5bf762-2ab9-4d9f-8d68-b766fb6f8ac7")
 	)
 	(junction
 		(at 109.22 50.8)
@@ -4578,6 +4577,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 110.49) (xy 163.83 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58aab0a8-4a59-4cca-8462-ec865c2071e6")
+	)
+	(wire
+		(pts
 			(xy 214.63 69.85) (xy 215.9 69.85)
 		)
 		(stroke
@@ -4888,7 +4897,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 106.68) (xy 163.83 113.03)
+			(xy 163.83 106.68) (xy 163.83 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5548,7 +5557,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 109.22) (xy 152.4 109.22)
+			(xy 142.24 109.22) (xy 148.59 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6498,7 +6507,7 @@
 	)
 	(hierarchical_label "ISENSE1_A"
 		(shape output)
-		(at 152.4 109.22 0)
+		(at 148.59 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10998,7 +11007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "foc_v2:AMASS_XT30PW-M_Edge_NoSilk"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
 			(at 34.29 190.5 0)
 			(hide yes)
 			(show_name no)

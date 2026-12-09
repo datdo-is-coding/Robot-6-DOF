@@ -6,7 +6,7 @@
     "hidden_netclasses": [],
     "hidden_nets": [],
     "high_contrast_mode": 1,
-    "net_color_mode": 1,
+    "net_color_mode": 2,
     "opacity": {
       "images": 0.6,
       "outside_group": 1.0,
@@ -35,7 +35,6 @@
       "vias",
       "footprint_text",
       "footprint_anchors",
-      "ratsnest",
       "grid",
       "footprints_front",
       "footprints_back",
@@ -53,11 +52,9 @@
       "conflict_shadows",
       "shapes",
       "board_outline_area",
-      "ly_points",
-      "subgrids",
-      "via_stitching"
+      "ly_points"
     ],
-    "visible_layers": "00000000_00000000_00000008_82002277",
+    "visible_layers": "00000000_00000000_00000000_a2002277",
     "zone_display_mode": 0
   },
   "git": {
@@ -68,7 +65,7 @@
   },
   "meta": {
     "filename": "foc_v2.kicad_prl",
-    "version": 7
+    "version": 5
   },
   "net_inspector_panel": {
     "col_hidden": [

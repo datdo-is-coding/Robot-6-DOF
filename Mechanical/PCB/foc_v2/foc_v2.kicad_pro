@@ -2,91 +2,6 @@
   "board": {
     "3dviewports": [],
     "design_settings": {
-      "bom_export_filename": "${PROJECTNAME}.csv",
-      "bom_fmt_presets": [],
-      "bom_fmt_settings": {
-        "field_delimiter": ",",
-        "include_byte_order_mark": false,
-        "keep_line_breaks": false,
-        "keep_tabs": false,
-        "name": "CSV",
-        "ref_delimiter": ",",
-        "ref_range_delimiter": "",
-        "string_delimiter": "\""
-      },
-      "bom_presets": [],
-      "bom_settings": {
-        "exclude_dnp": false,
-        "fields_ordered": [
-          {
-            "group_by": false,
-            "label": "Reference",
-            "name": "Reference",
-            "show": true
-          },
-          {
-            "group_by": false,
-            "label": "Qty",
-            "name": "${QUANTITY}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Value",
-            "name": "Value",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "DNP",
-            "name": "${DNP}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Exclude from BOM",
-            "name": "${EXCLUDE_FROM_BOM}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Exclude from Board",
-            "name": "${EXCLUDE_FROM_BOARD}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Exclude from Simulation",
-            "name": "${EXCLUDE_FROM_SIM}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Exclude from Position Files",
-            "name": "${EXCLUDE_FROM_POS_FILES}",
-            "show": true
-          },
-          {
-            "group_by": true,
-            "label": "Footprint",
-            "name": "Footprint",
-            "show": true
-          },
-          {
-            "group_by": false,
-            "label": "Datasheet",
-            "name": "Datasheet",
-            "show": true
-          }
-        ],
-        "filter_scope": "reference",
-        "filter_string": "",
-        "group_symbols": true,
-        "include_excluded_from_bom": true,
-        "name": "Default Editing",
-        "sort_asc": true,
-        "sort_field": "Reference"
-      },
       "defaults": {
         "apply_defaults_to_fp_barcodes": false,
         "apply_defaults_to_fp_dimensions": false,
@@ -167,11 +82,9 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "assertion_failure": "error",
         "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "error",
-        "copper_outside_board": "warning",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
         "creepage": "error",
@@ -182,11 +95,9 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
-        "footprint_scaled_with_pads": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_aspect_ratio": "error",
         "hole_clearance": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
@@ -197,21 +108,12 @@
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
-        "line_width": "warning",
         "malformed_courtyard": "error",
-        "malformed_microvia_stack_span": "error",
-        "microvia_crosses_core": "warning",
         "microvia_drill_out_of_range": "error",
-        "microvia_spans_dielectrics": "warning",
-        "microvia_stack_depth": "error",
-        "microvia_stack_not_filled": "warning",
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
-        "net_chain_return_path": "error",
-        "net_chain_stub_length": "error",
-        "net_chain_tuning_profiles": "error",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "error",
@@ -240,8 +142,6 @@
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
-        "via_diameter": "error",
-        "via_stitch_overlap": "error",
         "zones_intersect": "error"
       },
       "rules": {
@@ -256,7 +156,6 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_silk_line_width": 0.08,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
@@ -359,32 +258,16 @@
           "drill": 0.4
         }
       ],
-      "via_stack_presets": [],
       "zones_allow_external_fillets": false
-    },
-    "idf_export": {
-      "calculate_height_from_models": true,
-      "include_dnp": true,
-      "include_unspecified": true,
-      "origin_mode": 2,
-      "part_number_field": "Value",
-      "units": 0,
-      "user_origin_x": 0.0,
-      "user_origin_y": 0.0
     },
     "ipc2581": {
       "bom_rev": "",
-      "custom_sections": false,
       "dist": "",
       "distpn": "",
       "internal_id": "",
       "mfg": "",
-      "mode": "",
       "mpn": "",
-      "net_names": "",
-      "ref_des": "",
-      "sch_revision": "",
-      "sections": ""
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -406,7 +289,7 @@
   "erc": {
     "erc_exclusions": [],
     "meta": {
-      "version": 1
+      "version": 0
     },
     "pin_map": [
       [
@@ -587,9 +470,6 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "duplicate_sheet_suffix": "error",
-      "empty_label_name": "error",
-      "empty_power_value": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
@@ -611,15 +491,10 @@
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
-      "pin_map_bad_pad": "error",
-      "pin_map_duplicate_pad": "error",
-      "pin_map_stale_pin": "warning",
-      "pin_map_unmapped_pin": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
-      "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
@@ -633,20 +508,16 @@
       "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
-      "variant_symbol_incompatible": "warning",
-      "variant_symbol_invalid": "error",
-      "wire_dangling": "error",
-      "wired_implicit_power": "warning"
+      "wire_dangling": "error"
     }
   },
   "libraries": {
-    "pinned_design_block_libs": [],
     "pinned_footprint_libs": [],
     "pinned_symbol_libs": []
   },
   "meta": {
     "filename": "foc_v2.kicad_pro",
-    "version": 4
+    "version": 3
   },
   "net_settings": {
     "classes": [
@@ -943,9 +814,14 @@
     "meta": {
       "version": 5
     },
-    "net_chain_classes": {},
-    "net_chain_netclasses": {},
-    "net_colors": {},
+    "net_colors": {
+      "/GATE_DRV/GHA": "rgb(0, 72, 0)",
+      "/GATE_DRV/GHB": "rgb(0, 72, 72)",
+      "/GATE_DRV/GHC": "rgb(72, 0, 0)",
+      "/GATE_DRV/GLA": "rgb(72, 0, 72)",
+      "/GATE_DRV/GLB": "rgb(72, 72, 0)",
+      "/GATE_DRV/GLC": "rgb(128, 77, 0)"
+    },
     "netclass_assignments": {},
     "netclass_patterns": [
       {
@@ -1347,9 +1223,6 @@
     ]
   },
   "pcbnew": {
-    "find_by_properties": {
-      "recent_queries": []
-    },
     "last_paths": {
       "idf": "",
       "netlist": "",
@@ -1363,16 +1236,13 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "increment_pasted_suffix": true,
       "method": 0,
-      "reused_sheet_suffixes": false,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
-      "include_byte_order_mark": false,
       "keep_line_breaks": false,
       "keep_tabs": false,
       "name": "CSV",
@@ -1445,7 +1315,6 @@
           "show": true
         }
       ],
-      "filter_scope": "reference",
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
@@ -1453,21 +1322,7 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": null,
-    "compare_symbols": {
-      "dnp_flags": false,
-      "exclude_from_board_flags": true,
-      "exclude_from_bom_flags": false,
-      "exclude_from_position_file_flags": true,
-      "extra_fields": false,
-      "field_positions": false,
-      "field_styles": false,
-      "field_texts": true,
-      "field_visibilities": false,
-      "missing_fields": true,
-      "pin_alt_function_definitions": true,
-      "pin_name_number_visibilities": false
-    },
+    "bus_aliases": {},
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -1489,7 +1344,6 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
-      "show_dnp_markers": true,
       "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
@@ -1509,7 +1363,7 @@
         "uuid": "b5c0d4be-7ad7-4dae-8125-334a612efd8d"
       }
     ],
-    "used_designators": "#FLG1,#FLG3-5,#PWR1-31,#PWR36,#PWR81-92,C1-21,C47-49,D1-5,FB1,H1-4,IC1,J1,J4-5,J7-9,L1,R1-6,R9,R26-31,TP1-3,U1-2,U8-9,Y1",
+    "used_designators": "#FLG1,#FLG3-5,#PWR1-31,#PWR36,#PWR81-92,C1-21,C47-49,D1-5,FB1,H1-4,IC1,J1,J4-5,J7-9,J14-15,L1,R1-6,R9,R26-31,TP1-3,U1-2,U8-9,Y1",
     "variants": []
   },
   "sheets": [
@@ -1537,7 +1391,7 @@
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
-      "version": 2
+      "version": 0
     },
     "tuning_profiles_impedance_geometric": []
   }
