@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="476" viewBox="0 0 840 476">
+<rect width="840" height="476" rx="16" fill="#11222d"/>
+<g font-family="DejaVu Sans" fill="#f2f7fa">
+<text x="28" y="37" font-size="22" font-weight="bold">FOC v2  ·  Mặt có MOSFET  ·  Pha B</text>
+<text x="28" y="66" font-size="16">Đặt hàng chân pha ở trên, J3 bên trái và J2 bên phải</text>
+<g fill="#395463" stroke="#7997a6" stroke-width="2">
+<circle cx="100" cy="134" r="44"/><circle cx="608" cy="134" r="44"/>
+<rect x="320" y="294" width="245" height="125" rx="7"/>
+<rect x="635" y="294" width="162" height="125" rx="7"/>
+<rect x="40" y="294" width="200" height="125" rx="7"/>
+<rect x="325" y="115" width="46" height="136" rx="5"/>
+<rect x="397" y="204" width="85" height="40" rx="4"/>
+</g>
+<g fill="#ffb64e"><rect x="325" y="161" width="46" height="42"/><rect x="325" y="207" width="46" height="37"/><rect x="337" y="265" width="25" height="41"/><rect x="400" y="208" width="27" height="32"/></g>
+<rect x="325" y="120" width="46" height="40" fill="#ca9fff"/>
+<g fill="#52d7c0"><rect x="452" y="208" width="27" height="32"/><rect x="400" y="265" width="25" height="41"/><rect x="464" y="265" width="25" height="41"/><rect x="527" y="265" width="25" height="41"/></g>
+<path d="M348 224 H414 M349 224 V284" stroke="#ffb64e" stroke-width="5" fill="none"/>
+<g text-anchor="middle" font-weight="bold" font-size="22">
+<text x="100" y="142">J3</text><text x="608" y="142">J2</text><text x="443" y="378">Q3</text><text x="716" y="366">Q4</text><text x="140" y="366">Q6</text>
+<text x="285" y="189" fill="#ffb64e">R3</text><text x="439" y="191">R57</text>
+<g font-size="15"><text x="349" y="328" fill="#ffb64e">4 · G</text><text x="412" y="328" fill="#52d7c0">3 · S</text><text x="476" y="328" fill="#52d7c0">2 · S</text><text x="539" y="328" fill="#52d7c0">1 · S</text></g></g>
+<g font-size="16"><text x="189" y="144" fill="#ca9fff">GHB từ IC1 →</text><text x="28" y="454" fill="#ffb64e">Cam · Gate Q3</text><text x="213" y="454" fill="#52d7c0">Xanh · Source Q3 / SHB</text><text x="516" y="454">Sơ đồ vị trí, không theo tỉ lệ</text></g>
+</g></svg>

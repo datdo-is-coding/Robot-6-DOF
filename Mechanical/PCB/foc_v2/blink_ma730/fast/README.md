@@ -1,0 +1,9 @@
+# MA732 qua USB-C trên FOC v2
+
+Từ thư mục `blink_ma730`, chạy `make fast` để tạo `build/ma732_fast.elf` và `build/ma732_fast.bin`. Dùng `python3 fast_monitor.py` (Tk, pyserial, NumPy). Cổng xuất hiện với tên **FOC v2 MA732 Fast**. Dùng `python3 capture.py 10` để đo trong 10 giây khi đã ngắt kết nối app.
+
+- **Ghi RAW** lưu luồng nhị phân đầy đủ, khoảng 46 MB/phút khi nén được. Đóng file rồi chạy `python3 export_raw.py ten_file.m732`. Đọc bằng `a = numpy.load('ten_file.npy', mmap_mode='r')`. Hai trường là `seq` (uint32, tự quay vòng) và `frame` (uint16). Góc độ bằng `a['frame'] * (360.0 / 65536)`. Các gói chưa đủ ở đầu và cuối bản ghi bị bỏ qua.
+- **CSV 100 Hz** và đồ thị chỉ lấy một điểm mỗi 10 ms. Không dùng đồ thị này để đánh giá chuyển động nhanh. σ khối là độ lệch chuẩn của góc tương đối so với điểm đầu khối. Khi trục quay, σ bao gồm cả chuyển động.
+- TIM2 chạy 84 MHz, chu kỳ 112 tick. CH1 tạo CS trên PA15, CH2 kích DMA1 Stream6 ghi 0 vào SPI3 sau 10 tick, CS nhả ở tick 96. SPI3 mode 3, 21 MHz, 16 bit. DMA1 Stream0 thu vào vòng 32768 mẫu (~43,7 ms). PC9 giữ thấp. Không dừng CPU lúc đo vì DMA tiếp tục chạy.
+- Gói little-endian 1020 byte gồm header 20 byte (xem capture.py) và 1000 byte dữ liệu. Kiểu 0xA55B chứa mẫu đầu và 998 hiệu int8 modulo 65536. Nếu hiệu vượt khoảng −128…127, kiểu 0xA55A lưu 500 mẫu 16 bit trực tiếp. USB có thể hụt băng thông khi liên tục phải dùng kiểu này. App đếm đứt quãng theo số thứ tự từ lúc mở cổng. Không có CRC riêng ở SPI.
+- Chỉ đọc cấu hình lúc khởi động. `filter_fw` là thanh ghi 14. `raw_low_reads`, `weak_reads` và `strong_reads` đếm 64 lần đọc thanh ghi 27, có hiệu chỉnh MGL theo MG1L và MG2L. Các cờ không đo trực tiếp mT. Tham khảo [MA732, bảng 3, 16 và mục MGL Application Note](https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MA732GQ-Z/).

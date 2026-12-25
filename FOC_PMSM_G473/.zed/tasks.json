@@ -1,0 +1,124 @@
+[
+  {
+    "label": "STM32 · Build Debug",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "build"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Build Release",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "build",
+      "release"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Rebuild Debug",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "rebuild"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Size",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "size"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · CubeMX",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "mx"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Serial 115200",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "monitor"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · FOC live USB CDC",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "live"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · OpenOCD server",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "server"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · GDB terminal attach",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "debug"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Build + flash (confirm)",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "flash"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  },
+  {
+    "label": "STM32 · Doctor",
+    "command": "/home/tuan/.local/bin/stm32",
+    "args": [
+      "doctor"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]

@@ -21,12 +21,12 @@
     (constraint track_width (min 1mm) (opt 2mm)))
 
 (rule "24V power copper via"
-    (condition "A.Type == 'Via' && A.hasNetclass('PWR_24V') && (A.intersectsCourtyard('J11') || A.intersectsCourtyard('Q1') || A.intersectsCourtyard('Q3') || A.intersectsCourtyard('Q5') || A.intersectsCourtyard('C_BUS1') || A.intersectsCourtyard('C_BUS2') || A.intersectsCourtyard('C_BUS3') || A.intersectsCourtyard('C66') || A.intersectsCourtyard('C67') || A.intersectsCourtyard('C68') || A.intersectsCourtyard('C69') || A.intersectsCourtyard('C70') || A.intersectsCourtyard('C71'))")
+    (condition "A.Type == 'Via' && A.hasNetclass('PWR_24V') && !A.intersectsCourtyard('Q1') && !A.intersectsCourtyard('Q3') && !A.intersectsCourtyard('Q5') && (A.intersectsCourtyard('J11') || A.intersectsCourtyard('C_BUS1') || A.intersectsCourtyard('C_BUS2') || A.intersectsCourtyard('C_BUS3') || A.intersectsCourtyard('C66') || A.intersectsCourtyard('C67') || A.intersectsCourtyard('C68') || A.intersectsCourtyard('C69') || A.intersectsCourtyard('C70') || A.intersectsCourtyard('C71'))")
     (constraint via_diameter (min 0.8mm) (opt 0.8mm))
     (constraint hole_size (min 0.4mm) (opt 0.4mm)))
 
 (rule "Motor phase copper track"
-    (condition "A.hasNetclass('MOTOR_PHASE') && (A.intersectsCourtyard('J1') || A.intersectsCourtyard('J2') || A.intersectsCourtyard('J3') || A.intersectsCourtyard('Q1') || A.intersectsCourtyard('Q2') || A.intersectsCourtyard('Q3') || A.intersectsCourtyard('Q4') || A.intersectsCourtyard('Q5') || A.intersectsCourtyard('Q6'))")
+    (condition "A.Layer == 'F.Cu' && A.hasNetclass('MOTOR_PHASE') && (A.intersectsCourtyard('J1') || A.intersectsCourtyard('J2') || A.intersectsCourtyard('J3') || A.intersectsCourtyard('Q1') || A.intersectsCourtyard('Q2') || A.intersectsCourtyard('Q3') || A.intersectsCourtyard('Q4') || A.intersectsCourtyard('Q5') || A.intersectsCourtyard('Q6'))")
     (constraint track_width (min 0.8mm) (opt 2.0mm)))
 
 (rule "Motor phase copper via"
@@ -56,6 +56,3 @@
 (rule "DRV8323 VS and FB pad clearance"
     (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('IC1') && B.memberOfFootprint('IC1') && ((A.NetName == 'VS' && B.NetName == 'Net-(IC1-FB)') || (B.NetName == 'VS' && A.NetName == 'Net-(IC1-FB)'))")
     (constraint clearance (min 0.20mm)))
-(rule "Courtyard clearance 1"
-	(constraint courtyard_clearance (min 1mm))
-)

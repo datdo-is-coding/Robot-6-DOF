@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+<rect width="800" height="380" rx="14" fill="#10242c"/>
+<g font-family="DejaVu Sans" font-size="18" fill="#e4f3f6" text-anchor="middle">
+<text x="400" y="34" font-weight="bold">FOC v2 · MẶT DƯỚI · CỔNG USB-C HƯỚNG XUỐNG</text>
+<g fill="#344f59" stroke="#71929b" stroke-width="2">
+<rect x="455" y="111" width="90" height="33" rx="5"/>
+<rect x="575" y="286" width="90" height="32" rx="5"/>
+<rect x="338" y="249" width="124" height="89" rx="7"/>
+<path d="M385 345h30l-15 19z"/>
+</g>
+<text x="500" y="134">C64</text><text x="620" y="309">R64</text>
+<text x="400" y="300">U8</text>
+<path d="M450 199H128M548 199H597" stroke="#7be2d0" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="97" y="205">GND</text><text x="571" y="166">PA6</text>
+<g fill="#65431c" stroke="#ffbf51" stroke-width="3">
+<rect x="452" y="177" width="96" height="44" rx="4"/><rect x="598" y="169" width="124" height="60" rx="4"/>
+</g>
+<text x="500" y="205">R54</text><text x="660" y="205">R53</text>
+<text x="500" y="249" fill="#ffcd7b">10 kΩ · 0603</text>
+<text x="660" y="146" fill="#ffcd7b">150 kΩ · 0805</text>
+<text x="762" y="205">VS</text>
+<path d="M722 199h20" stroke="#7be2d0" stroke-width="3"/>
+<text x="180" y="95" fill="#9cbdc5">Sơ đồ vị trí gần U8</text>
+</g></svg>

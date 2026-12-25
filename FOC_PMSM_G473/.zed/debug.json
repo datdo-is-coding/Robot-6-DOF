@@ -1,0 +1,9 @@
+[
+  {
+    "label": "STM32 G473 · Attach OpenOCD (no flash)",
+    "adapter": "GDB",
+    "request": "attach",
+    "program": "$ZED_WORKTREE_ROOT/build/Debug/FOC_PMSM_G473.elf",
+    "target": "127.0.0.1:3333"
+  }
+]

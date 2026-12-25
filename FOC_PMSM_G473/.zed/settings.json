@@ -1,0 +1,4 @@
+{
+  "lsp": {"clangd": {"binary": {"path": "/usr/bin/clangd", "arguments": ["--query-driver=/home/tuan/tools/stm32-devkit/toolchain/bin/arm-none-eabi-gcc", "--background-index"]}}},
+  "dap": {"GDB": {"binary": "/usr/bin/gdb-multiarch", "args": ["-q", "-nx", "-i=dap"]}}
+}
