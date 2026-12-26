@@ -1,0 +1,19 @@
+# STM32CubeIDE reads this after objects.mk from both Debug/ and Release/.
+.DEFAULT_GOAL := all
+RUST_TARGET := thumbv7em-none-eabihf
+RUST_PROFILE := $(if $(filter Release,$(notdir $(CURDIR))),release,dev)
+RUST_DIR := $(if $(filter release,$(RUST_PROFILE)),release,debug)
+RUST_LIB := ../Rust/target/$(RUST_TARGET)/$(RUST_DIR)/libfoc_rust.a
+RUST_CARGO := PATH="$$HOME/.cargo/bin:$$PATH" cargo
+RUST_ARGS := --manifest-path ../Rust/Cargo.toml --target-dir ../Rust/target --target $(RUST_TARGET) --profile $(RUST_PROFILE)
+
+# USER_OBJS is both an ELF prerequisite and a linker input. Let Cargo check
+# its own dependencies on every Build, even if only a .rs file changed.
+USER_OBJS += $(RUST_LIB)
+.PHONY: rust-check-sources clean-rust
+$(RUST_LIB): rust-check-sources
+	$(RUST_CARGO) build $(RUST_ARGS) --locked
+
+clean: clean-rust
+clean-rust:
+	$(RUST_CARGO) clean $(RUST_ARGS) -p foc_rust
