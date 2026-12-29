@@ -2847,7 +2847,7 @@
 		)
 		(uuid "76b62c00-a6b5-4f88-9613-0a416fc385d1")
 	)
-	(text "CC1/CC2: independent 5.1k Rd. Internal STM32 USB termination."
+	(text "CC1, CC2 use 10k || 10k each. Internal USB termination."
 		(exclude_from_sim no)
 		(at 44.704 86.106 0)
 		(effects
@@ -4263,121 +4263,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 66.04 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2eace95b-6891-4178-9db1-0364e4551a30")
-		(property "Reference" "R40"
-			(at 68.58 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 68.58 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 66.04 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0402FR-075K1L"
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Library_ID" "Device:R"
-			(at 66.04 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62fbd0fe-19e7-467e-9ca5-bc4cdbc2d6ac")
-		)
-		(pin "2"
-			(uuid "ca22b5c1-ff31-46a9-a35a-7fa8ba66941f")
-		)
-		(instances
-			(project "foc_v3"
-				(path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3"
-					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "Device:R") (at 66.04 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2eace95b-6891-4178-9db1-0364e4551a30") (property "Reference" "R40" (at 68.58 34.29 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "10k" (at 68.58 36.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 66.04 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 66.04 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 66.04 35.56 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Tolerance" "1%" (at 66.04 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Library_ID" "Device:R" (at 66.04 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "62fbd0fe-19e7-467e-9ca5-bc4cdbc2d6ac")) (pin "2" (uuid "ca22b5c1-ff31-46a9-a35a-7fa8ba66941f")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "R40") (unit 1)))))
 	(symbol
 		(lib_id "power:GND")
 		(at 35.56 83.82 0)
@@ -4957,7 +4843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 203.2 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -4991,29 +4877,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC0402FR-0710KL"
-			(at 203.2 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Tolerance" "1%"
-			(at 203.2 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC Part #" "C60490"
 			(at 203.2 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5350,7 +5214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 58.42 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5381,17 +5245,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "C1005X7R1E104K050BB"
-			(at 58.42 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
 				)
 			)
 		)
@@ -5465,7 +5318,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "100k"
 			(at 219.71 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5476,7 +5329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 217.17 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5507,17 +5360,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0402FR-071ML"
-			(at 217.17 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
 				)
 			)
 		)
@@ -7309,7 +7151,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 180.34 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7343,29 +7185,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC0402FR-0710KL"
-			(at 180.34 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
 		(property "Tolerance" "1%"
-			(at 180.34 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "LCSC Part #" "C60490"
 			(at 180.34 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7402,121 +7222,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 73.66 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cbc0e26c-a8d3-47be-a281-f575b008f6b9")
-		(property "Reference" "R41"
-			(at 76.2 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 76.2 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 73.66 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC0402FR-075K1L"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Library_ID" "Device:R"
-			(at 73.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb72c1ea-19cf-4a23-8649-28eaef8d6d22")
-		)
-		(pin "2"
-			(uuid "d4a33c60-5616-4c87-b485-2719e10eb39e")
-		)
-		(instances
-			(project "foc_v3"
-				(path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3"
-					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(symbol (lib_id "Device:R") (at 73.66 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "cbc0e26c-a8d3-47be-a281-f575b008f6b9") (property "Reference" "R41" (at 76.2 34.29 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "10k" (at 76.2 36.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 73.66 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 73.66 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 73.66 35.56 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Tolerance" "1%" (at 73.66 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Library_ID" "Device:R" (at 73.66 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "cb72c1ea-19cf-4a23-8649-28eaef8d6d22")) (pin "2" (uuid "d4a33c60-5616-4c87-b485-2719e10eb39e")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "R41") (unit 1)))))
 	(symbol
 		(lib_id "power:GND")
 		(at 40.64 107.95 0)
@@ -7730,7 +7436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7761,17 +7467,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "C1005X7R1E104K050BB"
-			(at 40.64 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
 				)
 			)
 		)
@@ -7856,7 +7551,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 111.76 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7891,17 +7586,6 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 111.76 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "C1005X7R1E104K050BB"
 			(at 111.76 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8039,4 +7723,15 @@
 			)
 		)
 	)
+
+(symbol (lib_id "Device:R") (at 83.82 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "bc2d31e3-561e-5253-b404-76de5da5a658") (property "Reference" "R72" (at 86.36 34.29 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "10k" (at 86.36 36.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 83.82 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 83.82 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 83.82 35.56 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Tolerance" "1%" (at 83.82 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Library_ID" "Device:R" (at 83.82 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "3ba905b8-45ea-528f-bedd-354d7cea134e")) (pin "2" (uuid "1560dc3e-f29a-5f6d-9ab4-abccaeaae634")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "R72") (unit 1)))))
+(symbol (lib_id "power:GND") (at 83.82 41.91 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b554a27b-3937-5cf6-9614-83e16a3232b6") (property "Reference" "#PWR0170" (at 83.82 48.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "GND" (at 83.82 45.72 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "" (at 83.82 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 83.82 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 83.82 41.91 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Library_ID" "power:GND" (at 83.82 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "5283f8bc-d02f-56ed-8c6f-315143b150c5")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "#PWR0170") (unit 1)))))
+(label "CC1" (at 83.82 29.21 0)(effects(font(size 1 1))(justify left bottom))(uuid "f159faf6-c157-5327-a71e-8880117eb45e"))
+(wire (pts (xy 83.82 29.21)(xy 83.82 31.75))(stroke(width 0)(type default))(uuid "5c37d0eb-db43-5e87-aed7-6b00b2ea143d"))
+(wire (pts (xy 83.82 39.37)(xy 83.82 41.91))(stroke(width 0)(type default))(uuid "800d0dc7-a38b-5198-b72f-5cd1cae93777"))
+(symbol (lib_id "Device:R") (at 92.71 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "20f0a3dd-bb28-5492-82c3-af3b8f808ce4") (property "Reference" "R73" (at 95.25 34.29 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "10k" (at 95.25 36.83 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 92.71 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 92.71 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 92.71 35.56 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Tolerance" "1%" (at 92.71 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Library_ID" "Device:R" (at 92.71 35.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "6dd5d65b-ed3c-5a01-8fe1-e479b51b712b")) (pin "2" (uuid "e04960ff-1133-53a2-8416-a740917bdad4")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "R73") (unit 1)))))
+(symbol (lib_id "power:GND") (at 92.71 41.91 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5a46fc90-3544-558a-b674-f43129a77ed4") (property "Reference" "#PWR0171" (at 92.71 48.26 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Value" "GND" (at 92.71 45.72 0) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "" (at 92.71 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Datasheet" "" (at 92.71 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)) (justify left))) (property "Description" "" (at 92.71 41.91 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Library_ID" "power:GND" (at 92.71 41.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b365afd1-d9bd-5810-b174-a65e8e0310cb")) (instances (project "foc_v3" (path "/b5c0d4be-7ad7-4dae-8125-334a612efd8d/c41a4043-0de8-4c55-a88b-648ceae017c3" (reference "#PWR0171") (unit 1)))))
+(label "CC2" (at 92.71 29.21 0)(effects(font(size 1 1))(justify left bottom))(uuid "65f55609-e6ef-5856-a479-4cfba2b631eb"))
+(wire (pts (xy 92.71 29.21)(xy 92.71 31.75))(stroke(width 0)(type default))(uuid "25f1727c-28d6-52e4-a9e7-6d0ab83e8dd5"))
+(wire (pts (xy 92.71 39.37)(xy 92.71 41.91))(stroke(width 0)(type default))(uuid "f7ff576f-ffff-5676-bd37-bed32c7de8b9"))
 )

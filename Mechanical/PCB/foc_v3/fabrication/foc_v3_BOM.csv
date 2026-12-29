@@ -1,0 +1,38 @@
+﻿Nhóm,Giá trị PCB,Mã gợi ý / loại,Vỏ PCB,SL / bo,Ký hiệu,Yêu cầu và lưu ý,Shop VN,Link VN,Nhà phân phối,Mã đặt,Link hãng / phân phối
+Diode và LED,SMBJ30A,SMBJ30A,D_SMB_V3,1,D6,"TVS một chiều, 30 V, vỏ SMB. Link VN có tên lẫn P6KE30A, chỉ mua khi xác nhận đúng SMBJ30A dán.",Banlinhkien,https://banlinhkien.com/diode-tvs-p6ke30a-30v-smbj30a-p6646388.html,LCSC,C5359317,https://www.lcsc.com/product-detail/C5359317.html
+Tụ,100nF,CL10B104KB8NNNC,0603,14,"C4, C5, C7, C13, C15, C21, C50, C51, C52, C53, C59, C60, C61, C65",50V X7R • Xác nhận điện môi với shop VN hoặc dùng mã phân phối.,Banlinhkien,https://banlinhkien.com/tu-0603-104100nf-10-50v-10c-p6646054.html,LCSC,C1591,https://www.lcsc.com/product-detail/C1591.html
+Điện trở,10k,10k 0603,0603,16,"R6, R8, R32, R34, R40, R41, R42, R43, R51, R52, R54, R61, R62, R69, R72, R73","10 kΩ 1%, 0603.",Banlinhkien,https://banlinhkien.com/tro-0603-1-10k-50c-p6652900.html,,,
+Diode và LED,LED GREEN,LED GREEN 0603,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,1,D3,"LED xanh lá, kiểm tra cực K/A.",E360,https://dientu360.com/led-0603-xanh-la-10-chiec,,,
+Diode và LED,LED RED,LED RED 0603,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,2,"D1, D2","LED đỏ, kiểm tra cực K/A.",E360,https://dientu360.com/led-0603-do-10-chiec,,,
+Điện trở,100k,100k 0603,0603,12,"R10, R44, R50, R53, R55, R56, R57, R58, R59, R60, R67, R68","100 kΩ 1%, 0603.",E360,https://dientu360.com/tro-0603-100k-1-100pcs,,,
+Diode và LED,SS16,SS16,D_SMA,1,D4,Schottky 1 A 60 V SMA. Link VN là bản MIC.,Linh Kiện Chất Lượng,https://linhkienchatluong.vn/diode-schottky/sr160-ss16-sma-diode-schottky-1a-60v-chinh-hang-mic-10c_sp571_ct4337.aspx,LCSC,C432148,https://www.lcsc.com/product-detail/C432148.html
+Tụ,1nF,TCC0603COG102J500CT,0603,6,"C1, C2, C3, C54, C55, C56",50V C0G • Xác nhận điện môi với shop VN hoặc dùng mã phân phối.,Linh Kiện Chất Lượng,https://linhkienchatluong.vn/tu-dan-0603/tu-dan-0603-102-1nf-0001uf-50v-10-10-chiec_sp1607_ct14592.aspx,LCSC,C376765,https://www.lcsc.com/product-detail/C376765.html
+Tụ,33pF,GRM1885C1H330GA01D,0603,2,"C8, C9",50V C0G • Xác nhận điện môi với shop VN hoặc dùng mã phân phối.,Linh Kiện Chất Lượng,https://linhkienchatluong.vn/urltu-dan-0603/tu-dan-0603-33pf-50v-5-10c_sp1607_ct14361.aspx,LCSC,C426330,https://www.lcsc.com/product-detail/C426330.html
+Điện trở,100R,100R 0603,0603,6,"R37, R38, R39, R64, R70, R71","100 Ω 1%, 0603.",Linh Kiện Chất Lượng,https://linhkienchatluong.vn/dien-tro-dan-0603-116w-1/dien-tro-dan-0603-100r-1-01a-50c_sp836_ct5753.aspx,,,
+Điện trở,1k,RC0603FR-071KL,0603,7,"R9, R33, R35, R36, R63, R65, R66","1 kΩ 1%, 0603.",Linh Kiện Chất Lượng,https://linhkienchatluong.vn/dien-tro-dan-0603-116w-1/dien-tro-dan-0603-1k-1-01b-50c_sp836_ct5772.aspx,LCSC,C22548,https://www.lcsc.com/product-detail/C22548.html
+MOSFET,2N7002,"2N7002,215",SOT-23,1,Q7,"2N7002 kênh N, SOT-23.",Linh Kiện Cầu Giấy,https://lkcg.vn/linh-kien-mosfet-2n7002-chan-dan-sot-23-sl-5-chiec,LCSC,C65189,https://www.lcsc.com/product-detail/C65189.html
+Diode và LED,PESD3V3U1UA,"PESD3V3U1UA,115",D_SOD-323,1,D7,"PESD3V3U1UA,115",,,LCSC,C403915,https://www.lcsc.com/product-detail/C403915.html
+IC,AP2112K-3.3,AP2112K-3.3TRG1,SOT-23-5,1,U10,"3,3 V, SOT-23-5.",,,LCSC,C51118,https://www.lcsc.com/product-detail/C51118.html
+IC,DRV8323RSRGZR,DRV8323RSRGZR,Texas_RGZ0048A_VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_SolidEP_V3,1,IC1,"Đúng bản RS có SPI và buck, VQFN-48 có pad đáy.",,,LCSC,C545497,https://www.lcsc.com/product-detail/C545497.html
+IC,STM32F405RGTx,STM32F405RGT6,LQFP-64_10x10mm_P0.5mm,1,U1,"STM32F405RGT6, LQFP-64.",,,LCSC,C15742,https://www.lcsc.com/product-detail/C15742.html
+IC,TJA1051TK-3,TJA1051TK/3/1J,HVSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm,1,U9,"Chọn bản TK, HVSON-8 có pad đáy.",,,LCSC,C2875699,https://www.lcsc.com/product-detail/C2875699.html
+IC,USBLC6-2SC6,USBLC6-2SC6,SOT-23-6,1,U8,"Chọn ST, vỏ SOT-23-6.",,,LCSC,C7519,https://www.lcsc.com/product-detail/C7519.html
+Lọc và nguồn,22uH,SRN6045TA-220M,L_Bourns_SRN6045TA,1,L1,"22 µH, Isat ≥ 1,5 A. Chọn theo footprint Bourns, bỏ qua C6364792.",,,LCSC,C2044314,https://www.lcsc.com/product-detail/C2044314.html
+Lọc và nguồn,600R@100MHz,BLM18AG601SN1D,L_0603_1608Metric_Pad1.05x0.95mm_HandSolder,1,FB1,"600 Ω tại 100 MHz, 0603.",,,LCSC,C19330,https://www.lcsc.com/product-detail/C19330.html
+MOSFET,CSD18532Q5B,CSD18532Q5B,TDSON-8-1_V3,6,"Q1, Q2, Q3, Q4, Q5, Q6","Chọn TI, kiểm tra đáy tản nhiệt và chiều chân 1.",,,LCSC,C882766,https://www.lcsc.com/product-detail/C882766.html
+Tụ,1uF,CL10B105KB8NQNC,0603,5,"C6, C14, C18, C20, C57",50V X7R CL10B105KB8NQNC,,,LCSC,C5199872,https://www.lcsc.com/product-detail/C5199872.html
+Tụ,22uF,GRM31CZ71C226ME15L,C_1206_3216Metric,1,C16,"16 V X7R, 1206.",,,LCSC,C909845,https://www.lcsc.com/product-detail/C909845.html
+Tụ,22uF,CKG57NX7S2A226M500JJ,C_TDK_CKG57N_6.0x5.0mm,6,"C66, C67, C68, C69, C70, C71","100 V X7S, TDK MEGACAP có khung kim loại. Kiểm tra đúng bản 6 × 5 mm.",,,LCSC,C2168169,https://www.lcsc.com/product-detail/C2168169.html
+Tụ,4.7nF,CL10B472KB8NNNC,0603,3,"C62, C64, C72",50V X7R,,,LCSC,C1621,https://www.lcsc.com/product-detail/C1621.html
+Tụ,47nF,CL10B473KB8NNNC,0603,1,C19,50V X7R,,,LCSC,C1622,https://www.lcsc.com/product-detail/C1622.html
+Điện trở,2.2R,CRCW06032R20FKEA,0603,6,"R1, R2, R3, R4, R5, R7","2,2 Ω 1%, 0,1 W. Kiểm tra tải xung tại cổng MOSFET.",,,LCSC,C844352,https://www.lcsc.com/product-detail/C844352.html
+Điện trở,5m,WSLP25125L000FEA,R_2512_6332Metric,3,"R47, R48, R49","5 mΩ, 3 W, 1%. Đề xuất Vishay theo thông số. Mã gốc WSLP2512R0050FEA cần kiểm tra trước khi thay.",,,LCSC,C844913,https://www.lcsc.com/product-detail/C844913.html
+Điện trở,60.4R,RC0603FR-0760R4L,0603,2,"R45, R46","60,4 Ω 1%, hai nhánh kết thúc CAN.",,,LCSC,C245987,https://www.lcsc.com/product-detail/C245987.html
+Đầu nối,24V_IN,XT30PW-M,AMASS_XT30PW-M_Edge_NoSilk_V3,1,J11,AMASS XT30PW-M đực gắn ngang. Mua đầu cáp riêng.,,,LCSC,C42039231,https://www.lcsc.com/product-detail/C42039231.html
+Đầu nối,CAN1 / CAN2,S3B-XH-A(LF)(SN),JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal_V3,2,"J8, J9","JST XH ngang 3 chân, bước 2,50 mm. CAN1 và CAN2. Bỏ qua C293630 khác vỏ.",,,LCSC,C157928,https://www.lcsc.com/product-detail/C157928.html
+Đầu nối,Debug,B4B-XH-A(LF)(SN),JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical_V3,1,J5,"JST XH đứng 4 chân, bước 2,50 mm.",,,LCSC,C144395,https://www.lcsc.com/product-detail/C144395.html
+Đầu nối,USB_C_Receptacle_USB2.0_16P,GT-USB-7010ASV,USB_C_Receptacle_G-Switch_GT-USB-7010ASV_V3,1,J7,"USB-C 16 chân. Theo footprint G-Switch, bỏ qua C2927039. Đối chiếu bản vẽ trước khi gia công vỏ vì STEP dùng model GCT USB4105.",,,LCSC,C2988369,https://www.lcsc.com/product-detail/C2988369.html
+IC,MA732,MA732GQ-Z,MA732_QFN16_3x3,1,U2,QFN-16 3 × 3 mm. Bỏ U2 nếu dùng encoder ngoài chung CS tại J14.,,,LCSC CN,C3824836,https://item.szlcsc.com/4392510.html
+Thạch anh,12MHz,HL12000248,Crystal_SMD_3225-4Pin_3.2x2.5mm,1,Y1,"Thạch anh thụ động 4 pad, CL 18 pF, ESR ≤ 60 Ω. Đề xuất theo thông số Y1 thay mã cũ C9002.",,,LCSC CN,C50229271,https://item.szlcsc.com/52813739.html
+Tụ,10uF,CGA6P1X7S1N106K250AE,C_TDK_CGA6_SoftTerm_1210,5,"C_BUS1, C_BUS2, C_BUS3, C12, C17","75 V X7S, đầu mềm, AEC-Q200.",,,Mouser,TDK,https://www.mouser.com/en/ProductDetail/TDK/CGA6P1X7S1N106K250AE?qs=%252BICfH0Hx1eR38EXY1OFgsQ%3D%3D
+Tụ,2.2uF,C1608X7R1A225K080AC,0603,3,"C10, C11, C58","10 V X7R, ESR thấp. Kiểm tra C58 còn ≥ 1 µF tại 3,3 V.",,,Mouser,TDK,https://www.mouser.com/en/ProductDetail/TDK/C1608X7R1A225K080AC?qs=dfay7wIA1uF2Ft0%252BgrUWSg%3D%3D
