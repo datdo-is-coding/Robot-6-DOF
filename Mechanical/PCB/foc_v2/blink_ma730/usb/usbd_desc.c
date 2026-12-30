@@ -27,7 +27,9 @@
 #define USBD_LANGID_STRING            0x409
 #define USBD_MANUFACTURER_STRING      "STMicroelectronics"
 #define USBD_PRODUCT_HS_STRING        "STM32 Virtual ComPort in HS Mode"
-#ifdef FAST_CAPTURE
+#ifdef SERVO_USB
+#define USBD_PRODUCT_FS_STRING "FOC v2 Servo24"
+#elif defined(FAST_CAPTURE)
 #define USBD_PRODUCT_FS_STRING "FOC v2 MA732 Fast"
 #else
 #define USBD_PRODUCT_FS_STRING "FOC v2 MA730"

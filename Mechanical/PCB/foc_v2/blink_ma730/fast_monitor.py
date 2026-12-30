@@ -91,7 +91,7 @@ class FastMonitor(Monitor):
             prev_gaps = self.decoder.gaps
             self.elapsed += gap*ticks
             if gap:
-                self.next_point = self.elapsed
+                self.next_point = max(self.next_point, self.elapsed)
                 self.history.clear()
             # Sample a single point every 10 ms for CSV and the 10 s plot.
             end = self.elapsed + ticks*len(raw)
@@ -121,7 +121,7 @@ class FastMonitor(Monitor):
             self.rate_label.config(text=f'{self.rate:.1f}' if self.rate else '…')
             self.status.config(text=f'{self.port.port}   •   SPI 21 MHz   •   FW {self.fw}   •   '
                                f'Mất {gaps:,} mẫu   •   σ khối {self.noise:.3f}°'
-                               + (f'   •   Lỗi cấu hình {self.mismatch} / gói {self.decoder.bad}' if warning else ''),
+                               + (f'   •   SPI {self.last[-1]} / cấu hình {self.mismatch} / gói {self.decoder.bad}' if warning else ''),
                                fg=GOLD if warning else TEAL)
 
     def close(self):

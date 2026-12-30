@@ -1,4 +1,5 @@
 #include "stream.h"
+#include "servo_wire.h"
 #include "usbd_core.h"
 #include "usbd_cdc.h"
 #include "usbd_desc.h"
@@ -16,6 +17,10 @@ static USBD_CDC_HandleTypeDef storage;
 static uint8_t rx[64], tx[TX_SIZE] __attribute__((aligned(4)));
 static uint8_t coding[7] = {0x00, 0xc2, 0x01, 0, 0, 0, 8};
 static volatile uint8_t opened;
+#ifdef SERVO_USB
+static struct control_frame rx_frame;
+static unsigned rx_used;
+#endif
 volatile uint32_t usb_fault, usb_sent;
 
 void *cdc_alloc(size_t size) { return size <= sizeof storage ? &storage : NULL; }
@@ -24,28 +29,63 @@ uint32_t HAL_RCC_GetHCLKFreq(void) { return SystemCoreClock; }
 void HAL_Delay(uint32_t delay)
 {
     uint32_t start = ms;
-    while (ms - start <= delay) __NOP();
+    while (ms - start <= delay) {
+#ifdef SERVO_USB
+        if(!(GPIOC->ODR & (1u<<9)))IWDG->KR=0xaaaa;
+#endif
+        __NOP();
+    }
 }
 
 static int8_t start(void)
 {
     opened = 0;
+#ifdef SERVO_USB
+    rx_used = 0;
+#endif
     USBD_CDC_SetTxBuffer(&dev, tx, 0);
     return USBD_CDC_SetRxBuffer(&dev, rx);
 }
-static int8_t stop(void) { opened = 0; return USBD_OK; }
+static int8_t stop(void) {
+    opened=0;
+#ifdef SERVO_USB
+    rx_used=0;
+    control_lost();
+#endif
+    return USBD_OK;
+}
 static int8_t control(uint8_t cmd, uint8_t *data, uint16_t len)
 {
     if (cmd == CDC_GET_LINE_CODING && len == 7) memcpy(data, coding, 7);
     if (cmd == CDC_SET_LINE_CODING && len == 7) memcpy(coding, data, 7);
-    if (cmd == CDC_SET_CONTROL_LINE_STATE && !len)
+    if (cmd == CDC_SET_CONTROL_LINE_STATE && !len) {
         opened = ((USBD_SetupReqTypedef *)data)->wValue & 1u;
+#ifdef SERVO_USB
+        if (!opened) {
+            rx_used = 0;
+            control_lost();
+        }
+#endif
+    }
     return USBD_OK;
 }
 static int8_t receive(uint8_t *data, uint32_t *len)
 {
+#ifdef SERVO_USB
+    for(unsigned i=0;i<*len;i++){
+        uint8_t b=data[i];
+        if(rx_used<4 && b!=(uint8_t)"S24C"[rx_used])rx_used=0;
+        if(!rx_used && b!='S')continue;
+        ((uint8_t*)&rx_frame)[rx_used++]=b;
+        if(rx_used==sizeof rx_frame){
+            rx_used=0;
+            if(opened)control_receive(&rx_frame);
+        }
+    }
+#else
     (void)data;
     (void)len;
+#endif
     return USBD_CDC_ReceivePacket(&dev);
 }
 static USBD_CDC_ItfTypeDef callbacks = {
@@ -77,7 +117,38 @@ static int bus_ready(void)
     return attached && opened;
 }
 
-#ifndef FAST_CAPTURE
+#ifdef SERVO_USB
+static void publish_status(void)
+{
+    if(!opened || dev.dev_state!=USBD_STATE_CONFIGURED || !dev.pClassData || storage.TxState)return;
+    uint32_t words[15];
+    control_status(words);
+    memcpy(tx,words,sizeof words);
+    USBD_CDC_SetTxBuffer(&dev,tx,sizeof words);
+    if(USBD_CDC_TransmitPacket(&dev)==USBD_OK)usb_sent++;
+}
+void control_service(void)
+{
+    if((GPIOA->IDR&1u) || !opened){control_lost();return;}
+    if(USB_OTG_FS->GINTSTS & USB_OTG_FS->GINTMSK)HAL_PCD_IRQHandler(&hpcd);
+}
+void control_tick(unsigned cycle)
+{
+    control_service();
+    if(cycle%200==10)publish_status();
+}
+void stream_poll(uint32_t now,uint16_t frame,uint32_t count,uint32_t errors)
+{
+    (void)frame;(void)count;(void)errors;
+    static uint32_t last;
+    if(usb_fault || now-last<20)return;
+    last=now;
+    if(!bus_ready()){control_lost();return;}
+    NVIC_DisableIRQ(OTG_FS_IRQn);
+    publish_status();
+    NVIC_EnableIRQ(OTG_FS_IRQn);
+}
+#elif !defined(FAST_CAPTURE)
 static uint8_t *decimal(uint8_t *p, uint32_t value)
 {
     if (value >= 10) p = decimal(p, value / 10);

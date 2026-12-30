@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FOC Scope
+Comment=Theo dõi PM6010, MA732 và dòng d/q
+Exec=/usr/bin/python3 "/home/tuan/Robot-6-DOF/Mechanical/PCB/foc_v2/blink_ma730/foc_scope.py"
+Path=/home/tuan/Robot-6-DOF/Mechanical/PCB/foc_v2/blink_ma730
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Development;Electronics;

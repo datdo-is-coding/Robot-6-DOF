@@ -16,6 +16,7 @@ SECTIONS {
     _edata = .;
   } > RAM AT> FLASH
   _sidata = LOADADDR(.data);
+  .trace (NOLOAD) : { *(.trace) } > RAM
   .bss (NOLOAD) : {
     _sbss = .;
     *(.bss*) *(COMMON)

@@ -1,0 +1,30 @@
+457 original pins, 454 unchanged, 3 reassigned inside series networks, 20 added. All 477 pins matched.
+C72.1 new -> /GATE_DRV/PV_SENSE
+C72.2 new -> GND
+R53.1 VS -> Net-(R53-Pad1)
+R6.1 +5V -> Net-(R6-Pad1)
+R65.1 new -> +5V
+R65.2 new -> Net-(R6-Pad1)
+R66.1 new -> Net-(R66-Pad1)
+R66.2 new -> GND
+R67.1 new -> VS
+R67.2 new -> Net-(R53-Pad1)
+R68.1 new -> VS
+R68.2 new -> Net-(R53-Pad1)
+R69.1 new -> +3V3
+R69.2 new -> /GATE_DRV/SPI1_MISO
+R70.1 new -> /MCU/SPI2_SCK
+R70.2 new -> /MCU/ENC2_SCK
+R71.1 new -> /MCU/SPI2_SCK
+R71.2 new -> /MCU/ENC2_SCK
+R72.1 new -> /COMMUNICATION/CC1
+R72.2 new -> GND
+R73.1 new -> /COMMUNICATION/CC2
+R73.2 new -> GND
+R9.2 GND -> Net-(R66-Pad1)
+start 149 345 vias
+R 12 Counter({'100k': 9, '10k': 9, '2.2R': 6, '1k': 4, '5.1k': 3, '5m': 3, '100R': 3, '60.4R': 2, '3k3': 1, '18k': 1, '150k': 1, '33R': 1})
+C 10 Counter({'100nF': 14, '22uF': 7, '1nF': 6, '1uF': 5, '10uF': 5, '2.2uF': 3, '33pF': 2, '47nF': 1, '4.7nF': 1, '10nF': 1})
+foc_v3 159 185 vias
+R 7 Counter({'10k': 16, '100k': 12, '1k': 7, '2.2R': 6, '100R': 6, '5m': 3, '60.4R': 2})
+C 9 Counter({'100nF': 14, '22uF': 7, '1nF': 6, '1uF': 5, '10uF': 5, '2.2uF': 3, '4.7nF': 3, '33pF': 2, '47nF': 1})

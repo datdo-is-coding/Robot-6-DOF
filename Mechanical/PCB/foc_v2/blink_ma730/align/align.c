@@ -1,5 +1,8 @@
 // SWD-only bench test on foc_v2. No startup torque or persistent commands.
 #include "stm32f4xx.h"
+#ifdef SERVO_USB
+#include "servo_wire.h"
+#endif
 #include "limits.h"
 extern volatile uint32_t ms, spi_errors, samples;
 extern volatile uint16_t ma730_frame;
@@ -11,7 +14,7 @@ extern volatile uint16_t ma730_frame;
 
 enum { IDLE, CHECKING, CHECKED, DRIVING, DONE, FAULT };
 enum { OK, BUS, SPI, DRIVER, ADC_TIMEOUT, OFFSET, CURRENT, SENSOR, DEADLINE,
-       STOP, NO_CURRENT, POLARITY, DIVIDER, CLOCK, HARDWARE_LOCK, SUM_ERROR };
+       STOP, NO_CURRENT, POLARITY, DIVIDER, CLOCK, HARDWARE_LOCK, SUM_ERROR, LINK_LOST, TRAVEL, PWM_WINDOW, PWM_LEVEL };
 volatile struct {
     uint32_t state, error, mv, nf, angle, before, held, after, peak_ma, cycles,
              duty_max, off[3], reg[7], fault1, fault2, avg_ma, tick, gate, moe;
@@ -119,9 +122,37 @@ static const unsigned channel[]={1,3,4};
 #ifdef PAIRED
 #include "paired.h"
 volatile int pair_base[3];
-static int pair_raw[3][2];
+#ifdef SYNC_FOUR
+#define PHASE_SAMPLES 4
+#else
+#define PHASE_SAMPLES 2
+#endif
+static int pair_raw[3][PHASE_SAMPLES];
+#ifdef SYNC_R002
+#include "adc_sync.h"
+#endif
 static int read_pair(void)
 {
+#ifdef SYNC_R002
+    if(sync_active)return sync_pair();
+#endif
+#if defined(BENCH24_PARALLEL) || defined(SERVO_USB)
+    // ADC1 also measures the bus. Restore PA1 before each pair.
+    ADC1->SQR3=1;
+    for(int j=0;j<2;j++) {
+        ADC1->SR=ADC2->SR=ADC3->SR=0;
+        unsigned start=DWT->CYCCNT;
+        const unsigned go=ADC_CR2_ADON|ADC_CR2_SWSTART;
+        ADC1->CR2=go;
+        ADC2->CR2=go;
+        ADC3->CR2=go;
+        while(!(ADC1->SR & ADC2->SR & ADC3->SR & ADC_SR_EOC))
+            if(DWT->CYCCNT-start>168*10) return 0;
+        pair_raw[0][j]=ADC1->DR;
+        pair_raw[1][j]=ADC3->DR;
+        pair_raw[2][j]=ADC2->DR;
+    }
+#else
     for(int n=0;n<6;n++) {
         int i=n<3?n:5-n;
 #ifdef EARLY_C
@@ -141,13 +172,17 @@ static int read_pair(void)
         if(v<0) return 0;
         pair_raw[i][n/3]=v;
     }
+#endif
     return 1;
 }
 #endif
 #if !defined(LOW_SIDE_PROBE) && !defined(DRV_CHECK_ONLY)
 // ADC1 PA1=A, ADC3 PA3=B, ADC2 PA4=C. Independent ADCs, back-to-back
 // triggers. Compare PA3 after switching ADC1 from A and without switching ADC3.
+#ifndef VECTOR_TEST
 volatile int16_t b_trace[STEPS][2] __attribute__((section(".trace")));
+#endif
+
 volatile unsigned zero[5], ripple[5];
 static int read_phases(int raw[5])
 {
@@ -196,10 +231,18 @@ static int read_phases(int raw[5])
 static unsigned calibrate_phases(void)
 {
     unsigned sums[5]={0};
+#ifdef SERVO_USB
+    unsigned raw_sum[3]={0};
+#endif
     int lo[5]={4095,4095,4095,4095,4095}, hi[5]={0};
     for (int j=0;j<128;j++) {
         int raw[5];
         if (!read_phases(raw)) return ADC_TIMEOUT;
+#ifdef SERVO_USB
+        // Compare 256 raw samples on each phase ADC with injected offsets in 1/128 counts.
+        // Avoid rounding every odd pair upwards and then rounding again.
+        for(int i=0;i<3;i++)raw_sum[i]+=pair_raw[i][0]+pair_raw[i][1];
+#endif
         for (int i=0;i<PHASE_READS;i++) {
             sums[i]+=raw[i];
             if (raw[i]<lo[i]) lo[i]=raw[i];
@@ -207,7 +250,12 @@ static unsigned calibrate_phases(void)
         }
     }
     for (int i=0;i<PHASE_READS;i++) {
+#ifdef SERVO_USB
+        coarse128[i]=(raw_sum[i]+1)/2;
+        zero[i]=(raw_sum[i]+128)/256;
+#else
         zero[i]=(sums[i]+64)/128;
+#endif
         ripple[i]=hi[i]-lo[i];
         if (i<3) report.off[i]=zero[i];
         if (magnitude((int)zero[i]-2048)>150 || ripple[i]>32) return OFFSET;
@@ -236,21 +284,48 @@ static const volatile unsigned board_validated = BOARD_VALIDATED;
 volatile uint32_t drift[DRIFT_MS][3];
 static unsigned drift_check(unsigned length)
 {
+#ifdef PI_CENTER
+    // Compare offsets on the same ADC, rank and sampling aperture as PI.
+    TIM1->CCER=0;
+    unsigned rc=sync_start();
+    if(rc)return rc;
+    TIM1->EGR=TIM_EGR_UG;
+    TIM1->SR=0;
+    TIM1->CR1|=TIM_CR1_CEN;
+#endif
     for(unsigned ms_i=0;ms_i<length;ms_i++) {
         unsigned totals[3]={0};
         for(unsigned n=0;n<20;n++) {
             unsigned t=DWT->CYCCNT;
+#ifdef SERVO_USB
+            control_service();
+#endif
             if (abort_test || !(GPIOB->IDR&NF) || (GPIOA->IDR&0x700) ||
                 (GPIOB->IDR&0xe000) || (TIM1->BDTR&TIM_BDTR_MOE)) return STOP;
             if (!read_pair()) return ADC_TIMEOUT;
             for(unsigned i=0;i<3;i++) totals[i]+=pair_raw[i][0]+pair_raw[i][1];
+#ifdef PI_CENTER
+            while(!(TIM1->SR&TIM_SR_UIF))
+                if(DWT->CYCCNT-t>2*8400)return DEADLINE;
+            TIM1->SR=0;
+#else
             while(DWT->CYCCNT-t<8400) {}
+#endif
         }
         for(unsigned i=0;i<3;i++) drift[ms_i][i]=totals[i];
         IWDG->KR=0xaaaa;
+#ifdef PI_CENTER
+        report.mv=bus_mv(scan_stats.vbus);
+        if(!bus_ok(report.mv))return BUS;
+#else
         unsigned rc=bus_check();
         if(rc) return rc;
+#endif
     }
+#ifdef PI_CENTER
+    TIM1->CR1=0;
+    sync_stop();
+#endif
     return OK;
 }
 #endif
@@ -303,7 +378,12 @@ static unsigned prepare(void)
     rc=scope_cal();
     if (rc) return rc;
 #endif
+#ifdef SYNC_R002
+    rc=calibrate_phases();
+    return rc?rc:sync_bias();
+#else
     return calibrate_phases();
+#endif
 #else
     for (int i=0;i<3;i++) {
         unsigned sum=0;
@@ -413,12 +493,27 @@ static unsigned drive(void)
 #include "pulse_b.h"
 #endif
 #else
+#ifdef OPEN24
+#include "vector.h"
+#ifdef RUN24
+volatile unsigned heartbeat;
+volatile struct { unsigned elapsed,angle,peak,mv; } turns[RUN_BLOCKS*SECTORS/6];
+#endif
+#define MOTION_SAMPLES (VECTOR_TICKS/20)
+#define TRACE_SAMPLES 4096u
+volatile struct {
+    unsigned polarity, missing8, missing64, sum64;
+} warnings[SECTORS];
+#else
+#define MOTION_SAMPLES (STEPS/20)
+#define TRACE_SAMPLES STEPS
+#endif
 // One sample per millisecond, retained in RAM until reset.
 volatile struct {
     uint16_t angle;
     int16_t ia, ib, ic;
     uint16_t ccr, mv;
-} motion[STEPS/20];
+} motion[MOTION_SAMPLES];
 // Capture the exact 20 kHz sample even if a trip falls between logged points.
 volatile struct {
     int32_t ma[3], sum_ma;
@@ -431,7 +526,7 @@ volatile struct {
 } current_history[64];
 
 // Preserve all real shunt readings, including B. Do not reconstruct B from A+C.
-volatile int16_t phase_trace[STEPS][3];
+volatile int16_t phase_trace[TRACE_SAMPLES][3];
 volatile unsigned trip_mask;
 
 #ifdef C_10K
@@ -443,25 +538,42 @@ volatile unsigned trip_mask;
 #endif
 static void pwm_init(void)
 {
+#ifndef PI_CENTER
     // Edge aligned. Compare registers start at zero.
     TIM1->CR1=TIM_CR1_ARPE;
     TIM1->ARR=PWM_PERIOD-1;
+#endif
     TIM1->CCR1=TIM1->CCR2=TIM1->CCR3=0;
     TIM1->CCMR1=0x6868;
+#ifndef PI_CENTER
     TIM1->CCMR2=0x68;
+#endif
     TIM1->CCER=0x555;
     TIM1->BDTR=TIM_BDTR_OSSI|TIM_BDTR_OSSR|100u;
-    TIM1->EGR=TIM_EGR_UG;
-    TIM1->SR=0;
     for (int i=0;i<3;i++) {
         pin(GPIOA,8+i,2,1);
         pin(GPIOB,13+i,2,1);
     }
+    TIM1->EGR=TIM_EGR_UG;
+    TIM1->SR=0;
     TIM1->CR1|=TIM_CR1_CEN;
     TIM1->BDTR|=TIM_BDTR_MOE;
 }
 
-#if defined(C_10K)
+#ifdef PI_CENTER
+#define SAMPLE_TICK 3800u
+#elif defined(PI_ADC_WINDOW)
+#define SAMPLE_TICK (PI_TRIGGER_TICKS-168u)
+_Static_assert(SAMPLE_TICK>PI_MAX_CCR+100 && SAMPLE_TICK<4200,"GPIO sample window");
+#elif defined(OPEN_CAP20)
+#define SAMPLE_TICK 2688u
+_Static_assert(PWM_PERIOD==8400 && SAMPLE_TICK>=1680+1008,"6 us low-side settling");
+#elif defined(CURRENT_DQ)
+#define SAMPLE_TICK 2100u
+#elif defined(BENCH24_45)
+// Wait for switching transients to settle. Same timing for zero and load.
+#define SAMPLE_TICK 2100u
+#elif defined(C_10K)
 #define SAMPLE_TICK 2100u
 #elif defined(EARLY_C)
 #define SAMPLE_TICK 1344u
@@ -520,7 +632,7 @@ static unsigned measure_floor(unsigned k)
         int pos=0,neg=0;
         for(unsigned i=0;i<3;i++){
             int raw128=(drift[m][i]*16+2)/5;
-            int diff=(raw128-pair_base[i])*8250/(819*128);
+            int diff=(raw128-pair_base[i])*MA_NUM/(MA_DEN*128);
             if (VECTOR_MASK(k)&(1u<<i)) pos+=diff; else neg+=diff;
         }
         unsigned noise=max3(magnitude(pos),magnitude(neg),0);
@@ -528,6 +640,14 @@ static unsigned measure_floor(unsigned k)
     }
     return load_floor(report.mv,worst);
 }
+#endif
+#ifdef ROTOR_VOLTAGE
+#include "rotor_drive.h"
+#ifdef SERVO_USB
+#include "servo_usb.h"
+#endif
+#elif defined(RAMP200)
+#include "ramp_drive.h"
 #endif
 static unsigned drive(void)
 {
@@ -566,21 +686,39 @@ static unsigned drive(void)
 #endif
     start=ms;
 #endif
+#ifdef SYNC_R002
+    for(unsigned i=0;i<3;i++){
+        int reference=scan_stats.offset128[i];
+        if(magnitude(reference-pair_base[i])>3*128)return OFFSET;
+        pair_base[i]=reference;
+    }
+    unsigned sync_rc=sync_start();
+    if(sync_rc)return sync_rc;
+#endif
     report.state=DRIVING;
     pwm_init();
 #ifdef VECTOR_TEST
     // Measure zero with all lows conducting and no drive. Match ADC timing.
-    for (unsigned n=0;n<64;n++) {
+#ifdef CURRENT_DQ
+    enum { zero_pairs=256 };
+#else
+    enum { zero_pairs=64 };
+#endif
+    for (unsigned n=0;n<zero_pairs;n++) {
         unsigned begin=DWT->CYCCNT;
         TIM1->SR=0;
+#ifdef SYNC_R002
+        while ((n && !(TIM1->SR&TIM_SR_UIF)) || TIM1->CNT<SAMPLE_TICK)
+#else
         while (!(TIM1->SR&TIM_SR_UIF) || TIM1->CNT<SAMPLE_TICK)
+#endif
             if (DWT->CYCCNT-begin>2*PWM_PERIOD) return DEADLINE;
         if (abort_test || !(GPIOB->IDR&NF)) return STOP;
         if ((GPIOA->IDR&0x700) || (GPIOB->IDR&0xe000)!=0xe000) return DRIVER;
 #ifdef PAIRED
         if(!read_pair()) return ADC_TIMEOUT;
         for(unsigned i=0;i<3;i++) {
-            for(unsigned j=0;j<2;j++) {
+            for(unsigned j=0;j<PHASE_SAMPLES;j++) {
                 if(magnitude(pair_raw[i][j]-(int)zero[i])>10) return OFFSET;
                 base[i]+=pair_raw[i][j];
             }
@@ -598,6 +736,7 @@ static unsigned drive(void)
     for(unsigned i=0;i<3;i++){
 #ifdef PAIRED
 #ifdef OFF_BASE
+        base[i]=(base[i]+zero_pairs*PHASE_SAMPLES/256)/(zero_pairs*PHASE_SAMPLES/128);
         if (magnitude((int)base[i]-pair_base[i])>5*128) return OFFSET;
 #ifdef MATCH_LOW
         // Characterize the state change once, at rest, before any active vectors.
@@ -621,19 +760,34 @@ static unsigned drive(void)
 #endif
 #ifdef STEP_ZERO
 #ifdef C_LEAD
-    static volatile unsigned highs[6] __attribute__((used));
+    static volatile unsigned highs[SECTORS] __attribute__((used));
 #endif
-    static volatile int offsets[6][3] __attribute__((used));
+    static volatile int offsets[SECTORS][3] __attribute__((used));
 #ifdef LOAD_CHECK
-    static volatile unsigned floors[6] __attribute__((used));
+    static volatile unsigned floors[SECTORS] __attribute__((used));
     unsigned floor_ma=floors[0]=first_floor;
 #endif
     int original[3];
     for(unsigned i=0;i<3;i++) original[i]=offsets[0][i]=pair_base[i];
 #endif
+#ifdef RUN24
+#ifdef ROTOR_VOLTAGE
+    return rotor_drive(start);
+#elif defined(RAMP200)
+    return ramp_drive(start);
+#endif
+    unsigned last_beat=heartbeat, last_seen=ms, prev_angle=report.before;
+    if(!last_beat) return LINK_LOST;
+    for(unsigned block=0;block<RUN_BLOCKS;block++) {
+        sum=0;
+#endif
     for (unsigned k=0;k<ACTIVE_STEPS;k++) {
 #ifdef STEP_ZERO
-        if(k && !(k%SECTOR_TICKS)) {
+        if(!(k%SECTOR_TICKS) && (k
+#ifdef RUN24
+            || block
+#endif
+        )) {
             if (duty || TIM1->CCR1 || TIM1->CCR2 || TIM1->CCR3) return STOP;
             TIM1->BDTR &= ~TIM_BDTR_MOE;
             TIM1->CR1=0;
@@ -689,6 +843,21 @@ static unsigned drive(void)
 #endif
         while (TIM1->CNT<SAMPLE_TICK) {
 #ifdef C_LEAD
+#ifdef RUN24
+            // Bracket both GPIO reads. A SysTick between the old IDR read
+            // and CNT could associate a dead-time level with mid-pulse.
+            unsigned t0=TIM1->CNT;
+            unsigned actual=(GPIOA->IDR>>8)&7;
+            unsigned pins_b=GPIOB->IDR;
+            unsigned t1=TIM1->CNT;
+            if (!(pins_b&NF)) return DRIVER;
+            if (actual & ~VECTOR_MASK(k)) return PWM_LEVEL;
+            if (duty==MAX_CCR && t0>MAX_CCR*4/10 && t1<MAX_CCR*7/10 && t1>=t0) {
+                if (actual!=VECTOR_MASK(k) || ((pins_b>>13)&7)!=(7u^VECTOR_MASK(k)))
+                    return PWM_LEVEL;
+                high|=actual;
+            }
+#else
             unsigned actual=(GPIOA->IDR>>8)&7;
 #ifdef C_RESPONSE
             // At 9% the pulse is expected to be present around its midpoint.
@@ -703,6 +872,7 @@ static unsigned drive(void)
             high|=actual;
 #endif
             if (!(GPIOB->IDR&NF)) return DRIVER;
+#endif
 #endif
 #ifdef B_FIRST
             unsigned pins=GPIOA->IDR;
@@ -725,11 +895,21 @@ static unsigned drive(void)
 #ifdef C_LEAD
         if(high&~VECTOR_MASK(k)) return DRIVER;
         if(duty==MAX_CCR) {
+#ifdef RUN24
+            if(high!=VECTOR_MASK(k)) return PWM_WINDOW;
+#else
             if(high!=VECTOR_MASK(k)) return DRIVER;
+#endif
             highs[k/SECTOR_TICKS]++;
         }
 #endif
-#ifdef C_RESPONSE
+#ifdef RUN24
+        if (ms-start>31000 || TIM1->CNT>4200) return DEADLINE;
+#elif defined(OPEN24)
+        if (ms-start>1300 || TIM1->CNT>4200) return DEADLINE;
+#elif defined(BENCH24_REPEAT)
+        if (ms-start>455 || TIM1->CNT>4200) return DEADLINE;
+#elif defined(C_RESPONSE) && !defined(BENCH24_SLOW)
         if (ms-start>185 || TIM1->CNT>4200) return DEADLINE;
 #else
         if (ms-start>415 || TIM1->CNT>4200) return DEADLINE;
@@ -764,7 +944,7 @@ static unsigned drive(void)
 #endif
         for (unsigned i=0;i<3;i++) {
             last_current.ma[i]=ma[i];
-            phase_trace[k][i]=ma[i];
+            phase_trace[k%TRACE_SAMPLES][i]=ma[i];
         }
         last_current.sum_ma=ma[0]+ma[1]+ma[2];
         last_current.cycle=k;
@@ -785,7 +965,12 @@ static unsigned drive(void)
         unsigned idle=3-bridge[sector][0]-bridge[sector][1];
         if (magnitude(ma[idle])>100) trip_mask|=1u<<idle;
 #endif
+#ifdef OPEN24
+        unsigned sector_index=k/SECTOR_TICKS;
+        if (trip_mask) warnings[sector_index].polarity++;
+#else
         if (trip_mask) return POLARITY;
+#endif
         if (tick>=RISE && tick<HOLD_END) {
             for(unsigned i=0;i<3;i++) {
                 group[i]+=ma[i];
@@ -798,14 +983,25 @@ static unsigned drive(void)
                     short_group[i]=0;
                 }
 #ifdef LOAD_CHECK
-                // Never advance with a missing or inverted path, even briefly.
-                if (src<8*15 || sink>-8*15) return NO_CURRENT;
+                if (src<8*15 || sink>-8*15) {
+#ifdef OPEN24
+                    warnings[sector_index].missing8++;
+#else
+                    return NO_CURRENT;
+#endif
+                }
 #else
                 if (src<=0 || sink>=0 || (src<480 && sink>-480)) return NO_CURRENT;
 #endif
             }
             if ((tick-RISE)%WINDOW==WINDOW-1) {
-                if (magnitude(group[0]+group[1]+group[2])>40*WINDOW) return SUM_ERROR;
+                if (magnitude(group[0]+group[1]+group[2])>40*WINDOW) {
+#ifdef OPEN24
+                    warnings[sector_index].sum64++;
+#else
+                    return SUM_ERROR;
+#endif
+                }
 #ifdef TWO_LEGS
                 if (magnitude(group[idle])>40*WINDOW) return SUM_ERROR;
                 if (group[bridge[sector][0]]<60*WINDOW || group[bridge[sector][1]]>-60*WINDOW)
@@ -816,7 +1012,13 @@ static unsigned drive(void)
                 for (unsigned i=0;i<3;i++) {
                     if(mask&(1u<<i)) supply+=group[i]; else ret+=group[i];
                 }
+#ifdef OPEN24
+                // Log missing current separately from the sum check.
+                if (supply<(int)(floor_ma*WINDOW) || ret>-(int)(floor_ma*WINDOW))
+                    warnings[sector_index].missing64++;
+#else
                 if (!load_proven(supply,ret,floor_ma)) return NO_CURRENT;
+#endif
 #else
                 if (!balanced(mask,group)) return NO_CURRENT;
 #endif
@@ -839,6 +1041,20 @@ static unsigned drive(void)
             sample_angle();
             if (spi_errors) return SENSOR;
             report.angle=ma730_frame;
+#ifdef RUN24
+            unsigned beat=heartbeat;
+            if(beat!=last_beat) { last_seen=ms; last_beat=beat; }
+            if(ms-last_seen>=LINK_TIMEOUT_MS) return LINK_LOST;
+            if((k+LOG_DIV)%(6*SECTOR_TICKS)==0) {
+                unsigned slot=block*(SECTORS/6)+k/(6*SECTOR_TICKS);
+                turns[slot].elapsed=ms-start;
+                turns[slot].angle=ma730_frame;
+                turns[slot].peak=report.peak_ma;
+                turns[slot].mv=report.mv;
+                if(!travel_ok(prev_angle,ma730_frame)) return TRAVEL;
+                prev_angle=ma730_frame;
+            }
+#endif
             unsigned index=k/LOG_DIV;
             motion[index].angle=ma730_frame;
             motion[index].ia=ma[0];
@@ -859,7 +1075,11 @@ static unsigned drive(void)
         TIM1->CCR1=duty;
 #endif
         if (duty>report.duty_max) report.duty_max=duty;
+#ifdef RUN24
+        report.cycles=block*ACTIVE_STEPS+k+1;
+#else
         report.cycles=k+1;
+#endif
         IWDG->KR=0xaaaa;
         if (TIM1->CNT>=PWM_PERIOD-400) return DEADLINE;
         TIM1->SR=0;
@@ -868,7 +1088,14 @@ static unsigned drive(void)
             if (DWT->CYCCNT-mark>2*PWM_PERIOD) return DEADLINE;
         }
     }
+#ifdef RUN24
+    } // block
+#endif
+#ifdef OPEN24
+    return OK; // Completion indicates timing only. Check warnings and angle.
+#else
     return report.avg_ma<60?NO_CURRENT:OK;
+#endif
 }
 #endif
 
@@ -942,6 +1169,9 @@ void align_poll(void)
         report.error=divider_check();
         checked_at=ms;
     }
+#ifdef SERVO_USB
+    dispatch_usb();
+#endif
     unsigned cmd=command;
     if (!cmd) return;
     command=0;
@@ -961,18 +1191,77 @@ void align_poll(void)
 #ifdef B_FIRST
     int run=cmd==0x42464952u && report.state==CHECKED && ms-checked_at<60000;
 #else
+#ifdef RUN24
+#if defined(PI_CENTER) && defined(SENSE_ONLY)
+    int run=cmd==0x43503135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(PI_CENTER)
+#ifdef SERVO24
+    bench=bench_input;
+    int run=cmd==0x53525631u && heartbeat && !abort_test && request_ok(bench) &&
+            report.state==CHECKED && ms-checked_at<60000;
+#elif defined(HOLD_24)
+    int run=cmd==0x48323430u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(SWEEP_500)
+    int run=cmd==0x434E3530u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#else
+    int run=cmd==0x434E3135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#endif
+#elif defined(PI_ADC_WINDOW)
+    int run=cmd==0x50415731u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(PI_SLOW)
+    int run=cmd==0x50493135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(SENSE_ONLY)
+    int run=cmd==0x534E3135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(SHUNT_R015) && defined(OPEN_CAP20)
+    int run=cmd==0x4F4C3135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(SHUNT_R015) && defined(TWO_SHUNT_AB)
+    int run=cmd==0x41423135u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(TWO_SHUNT_AB)
+    int run=cmd==0x41425049u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(CURRENT_DQ)
+    int run=cmd==0x44515049u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(ROTOR_VOLTAGE)
+    int run=cmd==0x524f5431u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(OPEN_CAP20)
+    int run=cmd==0x4F4C3230u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(SLOW_RPM)
+    int run=cmd==0x534C4F57u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#elif defined(RAMP200)
+    int run=cmd==0x52323030u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#else
+    int run=cmd==0x52554e32u && heartbeat && report.state==CHECKED && ms-checked_at<60000;
+#endif
+#else
     int run=cmd==0x56454336u && report.state==CHECKED && ms-checked_at<60000;
+#endif
 #endif
 #else
     int run=cmd==CMD_ALIGN && report.state==CHECKED && ms-checked_at<60000;
 #endif
 #endif
 #endif
-    if (!run && !(cmd==CMD_CHECK && (report.state==IDLE || report.state==CHECKED))) return;
+    if (!run && !(cmd==CMD_CHECK && (report.state==IDLE || report.state==CHECKED))) {
+#ifdef SERVO_USB
+        if (cmd==0x53525631u) {
+            NVIC_DisableIRQ(OTG_FS_IRQn);
+            if (!start_requested) session_live=0;
+            NVIC_EnableIRQ(OTG_FS_IRQn);
+        }
+#endif
+        return;
+    }
     report.state=CHECKING;
+#ifdef SERVO_USB
+    // Both CHECK and START calibrate using timed injected ADC conversions.
+    // Service USB synchronously from the early half of each period.
+    NVIC_DisableIRQ(OTG_FS_IRQn);
+#endif
     unsigned err=prepare();
     if (!err && run) err=drive();
     TIM1->BDTR &= ~TIM_BDTR_MOE;
+#ifdef SYNC_R002
+    if(sync_active)sync_stop();
+#endif
     if (GPIOC->ODR&ENABLE) {
         report.fault1=drv(0x8000);
         report.fault2=drv(0x8800);
@@ -987,4 +1276,8 @@ void align_poll(void)
     checked_at=ms;
     report.error=err;
     report.state=err?FAULT:(run?DONE:CHECKED);
+#ifdef SERVO_USB
+    if(run)session_live=0;
+    NVIC_EnableIRQ(OTG_FS_IRQn);
+#endif
 }

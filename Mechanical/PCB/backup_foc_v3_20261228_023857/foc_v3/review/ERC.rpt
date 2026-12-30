@@ -1,0 +1,20 @@
+ERC report (2026-12-28T02:24:43, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /MCU/
+
+***** Sheet /GATE_DRV/
+
+***** Sheet /COMMUNICATION/
+
+***** Sheet /HALL/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

@@ -1,0 +1,4 @@
+phase,offset_adc_128,pkpk_counts,ref_half_before,ref_full,ref_half_after,vref_cal,vref_adc,pa6_adc,vbus_nominal_mv,fault1,fault2,pwm
+A,1974,10,1974,3639,1974,1499,1506,1891,24408,0,0,0
+B,1985,8,1985,3651,1986,1499,1506,1891,24408,0,0,0
+C,1994,8,1995,3658,1994,1499,1506,1891,24408,0,0,0

@@ -36,7 +36,7 @@ static void clock_init(void)
     RCC->APB1ENR |= RCC_APB1ENR_PWREN;
     (void)RCC->APB1ENR;
     PWR->CR |= PWR_CR_VOS;
-    FLASH->ACR = FLASH_ACR_LATENCY_5WS | FLASH_ACR_ICEN | FLASH_ACR_DCEN;
+    FLASH->ACR = FLASH_ACR_LATENCY_5WS | FLASH_ACR_PRFTEN | FLASH_ACR_ICEN | FLASH_ACR_DCEN;
     RCC->CFGR = RCC_CFGR_PPRE1_DIV4 | RCC_CFGR_PPRE2_DIV2;
     // HSE 8 MHz / 4 * 168 / 2 = 168 MHz, PLLQ = 7.
     RCC->PLLCFGR = RCC_PLLCFGR_PLLSRC_HSE | 4u | (168u << 6) | (7u << 24);
@@ -73,7 +73,9 @@ static void publish_angle(uint16_t frame)
 {
     ma730_frame = frame;
     ma730_raw14 = frame >> 2;
+#ifndef ROTOR_ALIGN
     ma730_deg = frame * (360.0f / 65536.0f);
+#endif
     ++samples;
 }
 
@@ -109,7 +111,7 @@ int main(void)
     GPIOA->BSRR = CS;
     GPIOA->MODER = (GPIOA->MODER & ~(3u << 30)) | (1u << 30);
 
-#ifdef ROTOR_ALIGN
+#if defined(ROTOR_ALIGN) && !defined(SERVO_FLASH)
     SCB->VTOR = 0x20000000u;
 #endif
     clock_init();
